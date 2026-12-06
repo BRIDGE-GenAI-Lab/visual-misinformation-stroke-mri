@@ -13,7 +13,7 @@ The code is released under the MIT licence (LICENSE). The tables hold numbers an
 
 ```
 code/           Python modules and numbered scripts, run from the repository root
-data/tables/    the result tables (CSV), unchanged; listed below
+data/tables/    the result tables (CSV), listed below; in three tables (vm_cue_transitions_gemma, vm_cue_transitions_summary, vm_transitions_gemma) the note column names the compute host generically, and every number is as produced
 requirements.txt, LICENSE, .gitignore
 ```
 
@@ -55,7 +55,6 @@ Run from the repository root with Python 3.12.
    python3 code/96_vmd_figures.py all --out DIR
    python3 code/97_vmd_final_figures.py --out DIR
    python3 code/98b_vmd_dual_figure_simple.py --out DIR
-   python3 code/98c_vmd_framework4.py --out DIR
    ```
 
 ## Requirements

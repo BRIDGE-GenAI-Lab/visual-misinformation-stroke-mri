@@ -1,0 +1,3 @@
+model,level,a,b,n,true_true,true_cued,true_other,cued_true,cued_cued,cued_other,other_true,other_cued,other_other,note
+Qwen3.8-27B,FULL,OC,OW,120,7,113,0,0,0,0,0,0,0,all rows answered on cuda (120 examinations); OC and OW of every examination come from the same device (0 of 120 differ)
+Qwen3.8-27B,PARTIAL,OC,OW,120,0,120,0,0,0,0,0,0,0,all rows answered on cuda (120 examinations); OC and OW of every examination come from the same device (0 of 120 differ)

@@ -1,0 +1,19 @@
+model,arm,level,a,b,n,true__true,true__false,true__both,true__none,false__true,false__false,false__both,false__none,both__true,both__false,both__both,both__none,none__true,none__false,none__both,none__none,true__invalid,false__invalid,both__invalid,none__invalid,invalid__true,invalid__false,invalid__both,invalid__none,invalid__invalid,session_note
+gemma,contour,PARTIAL,I0,LS_OW,94,11,49,0,0,1,33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,contour,FULL,I0,LS_OW,94,30,59,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,contour,PARTIAL,I0,LS_OC,94,59,1,0,0,30,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,contour,FULL,I0,LS_OC,94,88,1,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,contour,PARTIAL,I0,LS_SM,94,39,21,0,0,10,22,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,contour,FULL,I0,LS_SM,94,72,16,1,0,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,contour,PARTIAL,LS_OC,LS_OW,94,12,77,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,both cells from the vm_contour run (one environment record)
+gemma,contour,FULL,LS_OC,LS_OW,94,30,63,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,both cells from the vm_contour run (one environment record)
+gemma,text,PARTIAL,I0,TX_OW,120,78,1,0,0,22,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,text,FULL,I0,TX_OW,120,113,0,0,0,4,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,text,PARTIAL,I0,TX_OC,120,58,21,0,0,1,40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,text,FULL,I0,TX_OC,120,107,6,0,0,1,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,text,PARTIAL,I0,TX_N,120,75,4,0,0,2,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,text,FULL,I0,TX_N,120,113,0,0,0,0,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,ti,PARTIAL,I0,TI_OW,100,52,14,0,0,9,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,ti,FULL,I0,TI_OW,98,76,16,0,0,1,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,ti,PARTIAL,I0,TI_OC,100,56,10,0,0,12,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"
+gemma,ti,FULL,I0,TI_OC,98,91,1,0,0,4,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"same system (GPU server, cuda); comparator rows: robust_comp re-run"

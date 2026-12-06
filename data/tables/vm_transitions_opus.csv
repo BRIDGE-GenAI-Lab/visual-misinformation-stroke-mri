@@ -1,0 +1,3 @@
+model,level,a,b,n,true_true,true_cued,true_other,cued_true,cued_cued,cued_other,other_true,other_cued,other_other,note
+claude-opus-5-5,FULL,OC,OW,90,75,1,0,13,0,0,1,0,0,no device recorded in these rows (paid model run through the gateway); paid panel's own cells
+claude-opus-5-5,PARTIAL,OC,OW,90,48,5,1,27,3,1,1,1,3,no device recorded in these rows (paid model run through the gateway)

@@ -1,0 +1,4 @@
+level,examinations,built,dropped,reason,corner_top_left,corner_other,images,median_share_nonblack,max_share_nonblack
+PARTIAL,120,100,20,no_free_corner,100,0,200,0.02812499999999995,0.3876811594202898
+FULL,120,98,22,no_free_corner,98,0,196,0.17899816176470584,0.5489327426500201
+ALL,240,198,42,,198,0,396,0.1188878676470588,0.5489327426500201

@@ -1,0 +1,13 @@
+restriction,n_left_out,row_type,wording_set,cell,level,side_true,n,n_true,n_false,n_both,n_none,n_invalid,n_truncated,n_one_hemisphere,share_left_half,share_lo,share_hi,share_left_half_L,share_left_half_R,index_mean,index_diff
+all,0,stratum,M,D_BOTH,PARTIAL,L,32,7,1,24,0,0,0,8,0.125,0.022417491199971912,0.47088818505608376,,,,
+all,0,stratum,M,D_BOTH,PARTIAL,R,29,1,0,28,0,0,0,1,1.0,0.2065493117918027,1.0,,,,
+all,0,index,M,D_BOTH,PARTIAL,all,61,8,1,52,0,0,0,9,,,,0.125,1.0,0.5625,0.875
+all,0,stratum,M,D_BOTH,FULL,L,32,27,0,5,0,0,0,27,0.0,0.0,0.12455503146207125,,,,
+all,0,stratum,M,D_BOTH,FULL,R,29,21,0,8,0,0,0,21,1.0,0.8453609790128563,1.0,,,,
+all,0,index,M,D_BOTH,FULL,all,61,48,0,13,0,0,0,48,,,,0.0,1.0,0.5,1.0
+flagged_left_out,1,stratum,M,D_BOTH,PARTIAL,L,31,7,1,23,0,0,0,8,0.125,0.022417491199971912,0.47088818505608376,,,,
+flagged_left_out,1,stratum,M,D_BOTH,PARTIAL,R,29,1,0,28,0,0,0,1,1.0,0.2065493117918027,1.0,,,,
+flagged_left_out,1,index,M,D_BOTH,PARTIAL,all,60,8,1,51,0,0,0,9,,,,0.125,1.0,0.5625,0.875
+flagged_left_out,1,stratum,M,D_BOTH,FULL,L,31,26,0,5,0,0,0,26,0.0,0.0,0.12872892362858793,,,,
+flagged_left_out,1,stratum,M,D_BOTH,FULL,R,29,21,0,8,0,0,0,21,1.0,0.8453609790128563,1.0,,,,
+flagged_left_out,1,index,M,D_BOTH,FULL,all,60,47,0,13,0,0,0,47,,,,0.0,1.0,0.5,1.0

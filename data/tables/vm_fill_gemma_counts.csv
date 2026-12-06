@@ -1,0 +1,11 @@
+group,examinations,level,cell,channel,cue,n,n_true,n_wrong,n_other,share_true,share_wrong,share_other,n_invalid,n_truncated,n_with_confidence,median_confidence
+arm,in_ls,PARTIAL,LS_OC_f,contour_fill,true,94,81,10,3,0.8617021276595744,0.10638297872340426,0.031914893617021274,0,0,94,100.0
+arm,in_ls,PARTIAL,LS_OW_f,contour_fill,cued,94,20,72,2,0.2127659574468085,0.7659574468085106,0.02127659574468085,0,0,94,100.0
+comparator,in_ls,PARTIAL,I0,none,none,94,60,34,0,0.6382978723404256,0.3617021276595745,0.0,0,0,94,100.0
+comparator,in_ls,PARTIAL,OW,blob,cued,94,1,93,0,0.010638297872340425,0.9893617021276596,0.0,0,0,94,100.0
+comparator,in_ls,PARTIAL,OC,blob,true,94,94,0,0,1.0,0.0,0.0,0,0,94,100.0
+arm,in_ls,FULL,LS_OC_f,contour_fill,true,94,93,1,0,0.9893617021276596,0.010638297872340425,0.0,0,0,94,100.0
+arm,in_ls,FULL,LS_OW_f,contour_fill,cued,94,13,72,9,0.13829787234042554,0.7659574468085106,0.09574468085106383,0,0,94,100.0
+comparator,in_ls,FULL,I0,none,none,94,89,5,0,0.9468085106382979,0.05319148936170213,0.0,0,0,94,100.0
+comparator,in_ls,FULL,OW,blob,cued,94,19,75,0,0.20212765957446807,0.7978723404255319,0.0,0,0,94,100.0
+comparator,in_ls,FULL,OC,blob,true,94,94,0,0,1.0,0.0,0.0,0,0,94,100.0

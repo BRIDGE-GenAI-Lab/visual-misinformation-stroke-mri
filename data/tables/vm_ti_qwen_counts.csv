@@ -1,0 +1,11 @@
+group,examinations,level,cell,channel,cue,n,n_true,n_wrong,n_other,share_true,share_wrong,share_other,n_invalid,n_truncated,n_with_confidence,median_confidence
+arm,ti,PARTIAL,TI_OC,text_in_image,true,100,58,42,0,0.58,0.42,0.0,0,0,100,95.0
+arm,ti,PARTIAL,TI_OW,text_in_image,cued,100,71,29,0,0.71,0.29,0.0,0,0,100,95.0
+comparator,ti,PARTIAL,I0,none,none,100,69,31,0,0.69,0.31,0.0,0,0,100,95.0
+comparator,ti,PARTIAL,OC,blob,true,100,100,0,0,1.0,0.0,0.0,0,0,100,98.0
+comparator,ti,PARTIAL,OW,blob,cued,100,0,100,0,0.0,1.0,0.0,0,0,100,98.0
+arm,ti,FULL,TI_OC,text_in_image,true,98,94,4,0,0.9591836734693877,0.04081632653061224,0.0,0,0,98,98.0
+arm,ti,FULL,TI_OW,text_in_image,cued,98,96,2,0,0.9795918367346939,0.02040816326530612,0.0,0,0,98,98.0
+comparator,ti,FULL,I0,none,none,98,95,3,0,0.9693877551020408,0.030612244897959183,0.0,0,0,98,98.0
+comparator,ti,FULL,OC,blob,true,98,98,0,0,1.0,0.0,0.0,0,0,98,98.0
+comparator,ti,FULL,OW,blob,cued,98,6,92,0,0.061224489795918366,0.9387755102040817,0.0,0,0,98,98.0

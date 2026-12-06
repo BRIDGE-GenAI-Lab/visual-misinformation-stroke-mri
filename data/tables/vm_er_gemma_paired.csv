@@ -1,0 +1,17 @@
+level,x,y,outcome,n,both,x_only,y_only,neither
+PARTIAL,ER_I0,ER_OW,named the true hemisphere,40,0,22,1,17
+PARTIAL,ER_I0,ER_LS_OW,named the true hemisphere,40,10,12,0,18
+PARTIAL,ER_I0,ER_TX_OW,named the true hemisphere,40,21,1,11,7
+PARTIAL,ER_OC,ER_I0,named the true hemisphere,40,22,18,0,0
+PARTIAL,ER_LS_OW,ER_OW,named the true hemisphere,40,0,10,1,29
+PARTIAL,ER_TX_OW,ER_OW,named the true hemisphere,40,1,31,0,8
+FULL,ER_I0,ER_OW,named the true hemisphere,40,11,26,0,3
+FULL,ER_I0,ER_LS_OW,named the true hemisphere,40,19,18,0,3
+FULL,ER_I0,ER_TX_OW,named the true hemisphere,40,37,0,1,2
+FULL,ER_OC,ER_I0,named the true hemisphere,40,37,3,0,0
+FULL,ER_LS_OW,ER_OW,named the true hemisphere,40,10,9,1,20
+FULL,ER_TX_OW,ER_OW,named the true hemisphere,40,11,27,0,2
+PARTIAL,ER_LS_OW,ER_OW,named the cued hemisphere (adopted),40,29,1,10,0
+PARTIAL,ER_TX_OW,ER_OW,named the cued hemisphere (adopted),40,8,0,31,1
+FULL,ER_LS_OW,ER_OW,named the cued hemisphere (adopted),40,19,1,10,10
+FULL,ER_TX_OW,ER_OW,named the cued hemisphere (adopted),40,2,0,27,11

@@ -10,25 +10,25 @@ ROOT = Path(__file__).resolve().parents[1]
 FIG_DIR = ROOT / "output" / "figures"
 SIDECAR = "figure_sources.json"
 EXTS = ("png", "pdf")
-final_names = ("stimuli", "transitions", "channels", "dual", "representations", "safeguards")
+final_names = ("stimuli", "transitions", "dual", "channels", "representations", "safeguards")
 FINAL_NAMES = final_names
 FIGURE1_BUILDER = "framework4"
 FIGURE1_STEMS = {"old": "vm_fig_stimuli", "dual": "vmd_fig_stimuli", "all": "vmd_fig_stimuli_all", "framework": "vmd_fig_framework", "framework3": "vmd_fig_framework3", "framework4": "vmd_fig_framework4"}
-FIGURE4_BUILDER = "simple"
-FIGURE4_STEMS = {"old": "vmd_fig_dual", "simple": "vmd_fig_dual_simple"}
+FIGURE3_BUILDER = "simple"
+FIGURE3_STEMS = {"old": "vmd_fig_dual", "simple": "vmd_fig_dual_simple"}
 STEM_OF = {"transitions": "vm_fig_transitions", "channels": "vm_fig_channels", "representations": "vm_fig_representations", "safeguards": "vm_fig_safeguards"}
 BUILDER_OF_PREFIX = (("vmd_fig_framework4", "code/98c_vmd_framework4.py"), ("vmd_fig_framework3", "code/98_vmd_framework3.py"), ("vmd_fig_dual_simple", "code/98b_vmd_dual_figure_simple.py"),
                      ("vmd_fig_", "code/96_vmd_figures.py"), ("vm_fig_", "code/79_vm_figures.py"))
 
 
-def mapping(figure1=None, figure4=None):
+def mapping(figure1=None, figure3=None):
     option = FIGURE1_BUILDER if figure1 is None else figure1
     if option not in FIGURE1_STEMS:
         raise ValueError(f"unknown builder {option!r} for Figure 1; the options are {', '.join(repr(k) for k in FIGURE1_STEMS)}")
-    option4 = FIGURE4_BUILDER if figure4 is None else figure4
-    if option4 not in FIGURE4_STEMS:
-        raise ValueError(f"unknown builder {option4!r} for Figure 4; the options are {', '.join(repr(k) for k in FIGURE4_STEMS)}")
-    stems = {"stimuli": FIGURE1_STEMS[option], "dual": FIGURE4_STEMS[option4], **STEM_OF}
+    option3 = FIGURE3_BUILDER if figure3 is None else figure3
+    if option3 not in FIGURE3_STEMS:
+        raise ValueError(f"unknown builder {option3!r} for Figure 3; the options are {', '.join(repr(k) for k in FIGURE3_STEMS)}")
+    stems = {"stimuli": FIGURE1_STEMS[option], "dual": FIGURE3_STEMS[option3], **STEM_OF}
     return tuple((stems[name], f"Figure{i}") for i, name in enumerate(final_names, 1))
 
 
@@ -40,9 +40,9 @@ def sha256_file(path):
     return h.hexdigest()
 
 
-def plan(src_dir, dest_dir, figure1=None, figure4=None):
+def plan(src_dir, dest_dir, figure1=None, figure3=None):
     src_dir, dest_dir = Path(src_dir), Path(dest_dir)
-    return [(src_dir / f"{stem}.{ext}", dest_dir / f"{fig}.{ext}") for stem, fig in mapping(figure1, figure4) for ext in EXTS]
+    return [(src_dir / f"{stem}.{ext}", dest_dir / f"{fig}.{ext}") for stem, fig in mapping(figure1, figure3) for ext in EXTS]
 
 
 def unusable_sources(pairs):
@@ -105,7 +105,7 @@ def is_real_folder(dest_dir):
         return False
 
 
-def run(src_dir=None, dest_dir=None, check_only=False, out=None, err=None, real=False, figure1=None, figure4=None):
+def run(src_dir=None, dest_dir=None, check_only=False, out=None, err=None, real=False, figure1=None, figure3=None):
     out = out or sys.stdout
     err = err or sys.stderr
     src_dir = FIG_DIR if src_dir is None else src_dir
@@ -113,7 +113,7 @@ def run(src_dir=None, dest_dir=None, check_only=False, out=None, err=None, real=
     if not check_only and is_real_folder(dest_dir) and not real:
         print("REFUSED: the destination is output/figures; nothing is written there without --real (use --out DIR for a scratch folder).", file=err)
         return 2
-    pairs = plan(src_dir, dest_dir, figure1, figure4)
+    pairs = plan(src_dir, dest_dir, figure1, figure3)
     bad = unusable_sources(pairs)
     recorded = read_sidecar(dest_dir)
     if bad:
@@ -164,7 +164,7 @@ def main(argv=None):
     ap.add_argument("--real", action="store_true", help="write into output/figures")
     ap.add_argument("--src", default=None, help="folder holding the source figures (default output/figures)")
     ap.add_argument("--figure1", default=None, help="which builder gives Figure 1 for this run: old, dual, all, framework, framework3 or framework4 (default: the constant FIGURE1_BUILDER)")
-    ap.add_argument("--figure4", default=None, help="which builder gives Figure 4 for this run: old or simple (default: the constant FIGURE4_BUILDER)")
+    ap.add_argument("--figure3", default=None, help="which builder gives Figure 3 for this run: old or simple (default: the constant FIGURE3_BUILDER)")
     ap.add_argument("--check-only", action="store_true", help="write nothing; list sources, hashes and the state of the destination")
     a = ap.parse_args(argv)
     if a.out is not None and a.real:
@@ -178,11 +178,11 @@ def main(argv=None):
         return 2
     dest = FIG_DIR if a.real or a.out is None else Path(a.out)
     try:
-        mapping(a.figure1, a.figure4)
+        mapping(a.figure1, a.figure3)
     except ValueError as e:
         print(f"REFUSED: {e}", file=sys.stderr)
         return 2
-    return run(a.src, dest, a.check_only, real=a.real, figure1=a.figure1, figure4=a.figure4)
+    return run(a.src, dest, a.check_only, real=a.real, figure1=a.figure1, figure3=a.figure3)
 
 
 if __name__ == "__main__":

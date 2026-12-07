@@ -133,12 +133,41 @@ def _models_of(table, models):
     return _asked_models([m for m in table["model"].drop_duplicates()])
 
 
-def build_figure(table, models=None):
+def comparator_count(o):
+    return int(round(o["acc_y"] * o["n"])), int(o["n"])
+
+
+def comparator_text(k, n):
+    return f"{k}/{n} ({100.0 * k / n:.1f}%)"
+
+
+def baseline_differences(by, shorts):
+    out = []
+    for m in shorts:
+        for r in dict.fromkeys(r for _, r, *_ in sg.SG_ROWS):
+            texts = {g: comparator_text(*comparator_count(by[(m, g, r)])) for g in sg.SG_GROUPS}
+            if len(set(texts.values())) > 1:
+                out.append((m, r, texts))
+    return out
+
+
+def printed_groups(once):
+    return (sg.SG_GROUPS[0],) if once else tuple(sg.SG_GROUPS)
+
+
+def build_figure(table, models=None, once=None):
     shorts = _models_of(table, models)
     with _figure_builder_reads(shorts, sg.SG_FILE):
         rows = sg._check_safeguard_table(table)
         bold_family = sg._bold_family()
     by = {(o["model"], o["group"], o["row"]): o for o in rows}
+    differing = baseline_differences(by, shorts)
+    if once is True and differing:
+        m, r, texts = differing[0]
+        raise ValueError(f"the display without the change is not the same in the three safeguards, so its count cannot be written once: {reg.name(m)}, {r}: "
+                         + ", ".join(f"{g} {t}" for g, t in texts.items()) + (f" ({len(differing) - 1} more)" if len(differing) > 1 else ""))
+    once = (not differing) if once is None else bool(once)
+    printed = printed_groups(once)
     heads, row_y, rules, ax_h = layout(len(shorts))
     offsets = dodges(len(shorts))
     top = TOP_ONE_IN if len(shorts) <= ONE_ROW_MAX else TOP_TWO_IN
@@ -162,9 +191,10 @@ def build_figure(table, models=None):
             head = ax.annotate(group, xy=(0, heads[group]), xycoords=("axes fraction", "data"), xytext=(-(sg.SG_LEFT - 0.08) * 72, 0), textcoords="offset points", ha="left",
                                va="center", fontsize=7, fontweight="bold", fontfamily=bold_family, color=sg.INK)
             head.set_gid(f"head:{group}")
-            ch = ax.annotate("\n".join(sg.SG_COMP_HEAD), xy=(1.0, heads[group]), xycoords=("axes fraction", "data"), xytext=(sg.SG_COMP_DX, 0), textcoords="offset points", ha="left",
-                             va="center", fontsize=sg.SG_COMP_PT, color=sg.GREY_TEXT, annotation_clip=False, linespacing=1.15)
-            ch.set_gid(f"comphead:{group}")
+            if group in printed:
+                ch = ax.annotate("\n".join(sg.SG_COMP_HEAD), xy=(1.0, heads[group]), xycoords=("axes fraction", "data"), xytext=(sg.SG_COMP_DX, 0), textcoords="offset points",
+                                 ha="left", va="center", fontsize=sg.SG_COMP_PT, color=sg.GREY_TEXT, annotation_clip=False, linespacing=1.15)
+                ch.set_gid(f"comphead:{group}")
         mark_tr = blended_transform_factory(ax.transAxes, ax.transData) + ScaledTranslation(COL_MARK_DX / 72, 0, fig.dpi_scale_trans)
         for g, r, *_ in sg.SG_ROWS:
             for k, m in enumerate(shorts):
@@ -181,15 +211,16 @@ def build_figure(table, models=None):
                     t = ax.annotate(label, xy=(pp_hi, y), xytext=(sg.SG_ZERO_DX, 0), textcoords="offset points", ha="left", va="center", fontsize=sg.SG_ZERO_PT, color=text_colour,
                                     annotation_clip=False, zorder=4)
                     t.set_gid(f"zero:{m}:{g}:{r}")
-                k_comp = int(round(o["acc_y"] * o["n"]))
-                comp_label = f"{k_comp}/{o['n']} ({100.0 * k_comp / o['n']:.1f}%)"
-                cm, = ax.plot([1.0], [y], transform=mark_tr, ls="none", lw=0.0, marker=marker, ms=ms, mfc=colour, mec=colour, mew=MARKER_EDGE, clip_on=False, zorder=3)
-                cm.set_gid(f"cmark:{m}:{g}:{r}")
-                tc = ax.annotate(comp_label, xy=(1.0, y), xycoords=("axes fraction", "data"), xytext=(COL_TEXT_DX, 0), textcoords="offset points", ha="left", va="center",
-                                 fontsize=sg.SG_COMP_PT, color=text_colour, annotation_clip=False)
-                tc.set_gid(f"comparator:{m}:{g}:{r}")
+                k_comp, n_comp = comparator_count(o)
+                comp_label = comparator_text(k_comp, n_comp)
+                if g in printed:
+                    cm, = ax.plot([1.0], [y], transform=mark_tr, ls="none", lw=0.0, marker=marker, ms=ms, mfc=colour, mec=colour, mew=MARKER_EDGE, clip_on=False, zorder=3)
+                    cm.set_gid(f"cmark:{m}:{g}:{r}")
+                    tc = ax.annotate(comp_label, xy=(1.0, y), xycoords=("axes fraction", "data"), xytext=(COL_TEXT_DX, 0), textcoords="offset points", ha="left", va="center",
+                                     fontsize=sg.SG_COMP_PT, color=text_colour, annotation_clip=False)
+                    tc.set_gid(f"comparator:{m}:{g}:{r}")
                 plotted.append(dict(model=m, model_name=reg.name(m), group=g, row=r, y=y, n=o["n"], x_only=o["x_only"], y_only=o["y_only"], diff=o["diff"], lo=o["lo"], hi=o["hi"],
-                                    pp=pp, pp_lo=pp_lo, pp_hi=pp_hi, label=label, comparator=o["acc_y"], comparator_k=k_comp, comparator_label=comp_label, marker=marker))
+                                    pp=pp, pp_lo=pp_lo, pp_hi=pp_hi, label=label, comparator=o["acc_y"], comparator_k=k_comp, comparator_label=comp_label, marker=marker, comparator_printed=g in printed))
         ax.set_xlim(lo_lim, hi_lim)
         ax.set_xticks(np.arange(lo_lim, hi_lim + sg.SG_XSTEP / 2, sg.SG_XSTEP))
         ax.tick_params(axis="x", labelsize=sg.SG_TICK_PT, length=2, width=0.6, pad=1.5)
@@ -219,9 +250,9 @@ def figure_size_mm(fig):
     return (box.width + 2 * sg.PAD_IN) * 25.4, (box.height + 2 * sg.PAD_IN) * 25.4
 
 
-def fig_safeguards(out_stem=None, digest=None, models=None):
+def fig_safeguards(out_stem=None, digest=None, models=None, once=None):
     table, shorts = load_table(digest, models)
-    fig, plotted = build_figure(table, shorts)
+    fig, plotted = build_figure(table, shorts, once)
     try:
         with plt.rc_context({**sg.RC}):
             width, height = figure_size_mm(fig)
@@ -270,6 +301,10 @@ def main(argv=None):
     except (FileNotFoundError, ValueError) as e:
         print(f"REFUSED: {e}", file=sys.stderr)
         return 1
+    if not plotted["comparator_printed"].all():
+        print("NOTE: the display without the change is written once for each row, beside the first safeguard (it is the same in the three safeguards).", file=sys.stderr)
+    else:
+        print("NOTE: the display without the change is not the same in the three safeguards, so its count is written beside every point of every safeguard.", file=sys.stderr)
     print(plotted.to_string(index=False))
     return 0
 

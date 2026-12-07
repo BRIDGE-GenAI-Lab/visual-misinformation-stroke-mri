@@ -69,11 +69,11 @@ Run from the repository root with Python 3.12.
    python3 code/97_vmd_final_figures.py --out DIR
    python3 code/98b_vmd_dual_figure_simple.py --out DIR
    python3 code/79d_fig2_eight.py --out DIR
-   python3 code/79e_fig3_eight.py --out DIR
    python3 code/98d_vmd_dual_figure_eight.py --out DIR
+   python3 code/79e_fig3_eight.py --out DIR
    python3 code/79f_fig6_eight.py --out DIR
    ```
-   79d_fig2_eight.py, 79e_fig3_eight.py, 98d_vmd_dual_figure_eight.py and 79f_fig6_eight.py draw Figures 2, 3, 4 and 6 for all seven models in one order and colour scheme (code/fig_models_eight.py); they call the builders of 79_vm_figures.py and 98b_vmd_dual_figure_simple.py without changing them. 79f_fig6_eight.py and 41b_combined_table1.py also read JSON files that the analysis scripts write next to the tables (digest_confirm_all.json, analysis_confirm_<model>.json); these JSON files are not in data/tables, and each of these scripts stops with a message that names the missing file.
+   79d_fig2_eight.py draws Figure 2, 98d_vmd_dual_figure_eight.py Figure 3 (the two-contour figure), 79e_fig3_eight.py Figure 4 (the cue-channel figure) and 79f_fig6_eight.py Figure 6, for all seven models in one order and colour scheme (code/fig_models_eight.py); 97_vmd_final_figures.py copies the figure files to the names Figure1 to Figure6 in the order of the Results. The four figure scripts call the builders of 79_vm_figures.py and 98b_vmd_dual_figure_simple.py without changing them. 79f_fig6_eight.py and 41b_combined_table1.py also read JSON files that the analysis scripts write next to the tables (digest_confirm_all.json, analysis_confirm_<model>.json); these JSON files are not in data/tables, and each of these scripts stops with a message that names the missing file.
 
 ## Requirements
 

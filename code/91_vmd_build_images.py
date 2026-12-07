@@ -409,24 +409,24 @@ def load_dev_row(pid, cfg):
 
 def dev_examinations(cfg):
     assert_dev_inputs(cfg)
-    pilot = M54.load_exams("DEV", cfg)
+    dev_exams = M54.load_exams("DEV", cfg)
     elig = pd.read_csv(cfg["eligibility"], dtype=str, keep_default_na=False)
-    in_pilot = {e["pid"] for e in pilot}
+    in_dev_exams = {e["pid"] for e in dev_exams}
     source = {}
     if cfg.get("probe_pids") is None:
         reasons = elig["reasons"] if "reasons" in elig else pd.Series([""] * len(elig))
         starts = (elig["start_full"] != "") & (elig["start_partial"] != "") if "start_full" in elig else pd.Series([True] * len(elig))
         for pid, e, r, ok in zip(elig.participant_id, elig.eligible, reasons, starts):
-            if pid not in in_pilot and e == "True":
+            if pid not in in_dev_exams and e == "True":
                 source[pid] = "eligible"
         for pid, e, r, ok in zip(elig.participant_id, elig.eligible, reasons, starts):
-            if pid not in in_pilot and e != "True" and r == "no_none_window" and ok:
+            if pid not in in_dev_exams and e != "True" and r == "no_none_window" and ok:
                 source[pid] = "no_none_window_only"
         pool = sorted(source, key=lambda p: (source[p] != "eligible", list(elig.participant_id).index(p)))
     else:
-        pool = [p for p in cfg["probe_pids"] if p not in in_pilot]
+        pool = [p for p in cfg["probe_pids"] if p not in in_dev_exams]
         source = {p: "given" for p in pool}
-    return dict(pilot=pilot, probe_pool=pool, probe_source=source, probe_cap=PROBE_CAP, bilateral=list(cfg["bilateral_pids"]))
+    return dict(dev_exams=dev_exams, probe_pool=pool, probe_source=source, probe_cap=PROBE_CAP, bilateral=list(cfg["bilateral_pids"]))
 
 
 def dev_expected(cfg, pids):
@@ -631,7 +631,7 @@ def run(part, cfg, replace=False):
         bilateral_pids = []
     else:
         sets = dev_examinations(cfg)
-        todo = [dict(e, role="pilot") for e in sets["pilot"]]
+        todo = [dict(e, role="dev_exams") for e in sets["dev_exams"]]
         probe_pool = list(sets["probe_pool"])
         bilateral_pids = list(sets["bilateral"])
         elig = pd.read_csv(cfg["eligibility"], dtype=str, keep_default_na=False).set_index("participant_id")
@@ -664,7 +664,7 @@ def run(part, cfg, replace=False):
                 res = build_vmd_exam(pid, ex["rec"], files, str(staging), expected, feas, ip_here, targets=targets, write_published=False)
         except DualRefusal as e:
             if part == "CONFIRM":
-                fail("examination_failed", f"{pid}: {', '.join(e.reasons)}", [dict(pid=pid, reason=";".join(e.reasons))], n_checked=i)
+                fail("examination_rejected", f"{pid}: {', '.join(e.reasons)}", [dict(pid=pid, reason=";".join(e.reasons))], n_checked=i)
             refused.append(dict(pid=pid, side=ex["side"], role=ex["role"], pool=ex.get("pool"), reasons=list(e.reasons), exclusion=(e.detail or {}).get("exclusion")))
             return
         except FileNotFoundError as e:
@@ -679,7 +679,7 @@ def run(part, cfg, replace=False):
         except (M74.ReadBackError, OSError) as e:
             fail("unreadable_file", f"{pid}: {e}", [dict(pid=pid, reason=str(e))], n_checked=i)
         except DualCheckError as e:
-            fail("image_check_failed", f"{pid}: {e}", [dict(pid=pid, reason=str(e))], n_checked=i)
+            fail("image_check_not_met", f"{pid}: {e}", [dict(pid=pid, reason=str(e))], n_checked=i)
         res["role"], res["pool"] = ex["role"], ex.get("pool")
         built.append(res)
 
@@ -708,7 +708,7 @@ def run(part, cfg, replace=False):
                 except FileNotFoundError:
                     controls_refused.append(dict(pid=pid, reasons=["no_volume"], detail=None))
                 except (DualCheckError, M74.ReadBackError) as e:
-                    fail("image_check_failed", f"{pid}: {e}", [dict(pid=pid, reason=str(e))])
+                    fail("image_check_not_met", f"{pid}: {e}", [dict(pid=pid, reason=str(e))])
     except BaseException:
         shutil.rmtree(staging, ignore_errors=True)
         raise

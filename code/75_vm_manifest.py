@@ -135,7 +135,7 @@ def load_dev():
         integrity = json.load(f)
     index, sha = _read_index(DEV_FOLDER / "images_sha256.json", None, integrity.get("new_image_index_sha256"), "the development image index")
     order = [e["pid"] for e in integrity["examinations"]]
-    meta = pd.read_csv(arms.manifest_csv("dev_pilot"), dtype=str, keep_default_na=False)
+    meta = pd.read_csv(arms.manifest_csv("dev_reference"), dtype=str, keep_default_na=False)
     meta = meta[meta.pid.isin(set(order))].reset_index(drop=True)
     return DevStudy(meta=meta, order=order, in_arm={e["pid"] for e in integrity["examinations"] if e["in_arm_final"]}, index=index, index_sha256=sha, integrity=integrity)
 

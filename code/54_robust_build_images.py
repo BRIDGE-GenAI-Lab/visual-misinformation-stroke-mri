@@ -72,8 +72,8 @@ def make_cfg(part, root=arms.ROOT, overrides=None):
         cfg = dict(image_dir=d, arm_dirs={a: d / a for a in SR.BUILT_ARMS},
                    meta_csv={"single_slice": d / f"{arms.ARMS['single_slice']['tag']}_manifest.csv", "contour": d / f"{arms.ARMS['contour']['tag']}_manifest.csv"},
                    integrity=d / "robust_integrity.json", midline=d / f"{arms.ARMS['contour']['tag']}_midline.json", stats=d / "robust_stimuli_stats.csv",
-                   eligibility=inter / "soop_eligibility_dev.csv", main_manifest=inter / "dev_pilot_manifest.csv", data_dir=root / "data" / "soop_dev",
-                   index=None, index_sha256=None, reference_dir=out / "images" / "dev_pilot", n_exams=2 * DEV_PER_SIDE, freeze_full=False,
+                   eligibility=inter / "soop_eligibility_dev.csv", main_manifest=inter / "dev_reference_manifest.csv", data_dir=root / "data" / "soop_dev",
+                   index=None, index_sha256=None, reference_dir=out / "images" / "dev_reference", n_exams=2 * DEV_PER_SIDE, freeze_full=False,
                    contact_sheet=out / "figures" / "audit_dev_robust_contact.png", refusal=d / "robust_build_refusal.json")
     else:
         raise SystemExit(f"unknown partition {part!r}: DEV or CONFIRM")
@@ -327,7 +327,7 @@ def run(part, cfg, replace=False):
     if failures:
         shutil.rmtree(staging, ignore_errors=True)
         drop_sidecar(staging)
-        refuse(cfg, part, freeze, "check_failed", f"{len(failures)} cells of {len({f['pid'] for f in failures})} examinations failed a check or could not be built; "
+        refuse(cfg, part, freeze, "check_not_met", f"{len(failures)} cells of {len({f['pid'] for f in failures})} examinations did not pass a check or could not be built; "
                                                   "the set of examinations is changed before the build, not by it", failures, len(exams))
     built = {(r["pid"], r["level"], r["cell"]) for r in records}
     arm_out = {arm: manifest_items(arm, exams, nums) for arm in SR.BUILT_ARMS}
@@ -376,7 +376,7 @@ def run(part, cfg, replace=False):
                                       "ring pixels) on that side, and the changed-pixel column on the intended half of the tile (radiological)",
                               ring_rendering="ring pixels are the display pixels whose own mm position lies 18.1 to 21.1 mm from the centre",
                               downscale=SR.DOWNSCALE,
-                              refusal="any failed check or any cell that cannot be built refuses the whole build; nothing of it is kept"),
+                              refusal="any check that is not met or any cell that cannot be built refuses the whole build; nothing of it is kept"),
                  examinations=[nums[e["pid"]] for e in exams])
     texts[Path(cfg["integrity"])] = json.dumps(integ, indent=1, default=_json_default) + "\n"
     midline = {e["pid"]: nums[e["pid"]]["midline_ring_share_min"] for e in exams}

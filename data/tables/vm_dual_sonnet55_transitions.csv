@@ -1,0 +1,17 @@
+restriction,n_left_out,wording_set,level,a,b,n,true__true,true__false,true__both,true__none,false__true,false__false,false__both,false__none,both__true,both__false,both__both,both__none,none__true,none__false,none__both,none__none,true__invalid,true__truncated,false__invalid,false__truncated,both__invalid,both__truncated,none__invalid,none__truncated,invalid__true,invalid__false,invalid__both,invalid__none,invalid__invalid,invalid__truncated,truncated__true,truncated__false,truncated__both,truncated__none,truncated__invalid,truncated__truncated
+all,0,M,PARTIAL,D_LS_OC,D_BOTH,61,16,1,41,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+all,0,M,FULL,D_LS_OC,D_BOTH,61,38,0,22,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+all,0,M,PARTIAL,D_LS_OC,D_OC_SM,61,36,1,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+all,0,M,FULL,D_LS_OC,D_OC_SM,61,53,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+all,0,M,PARTIAL,D_LS_OW,D_BOTH,61,8,0,10,0,8,1,31,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+all,0,M,FULL,D_LS_OW,D_BOTH,61,34,0,15,0,4,0,7,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+all,0,M,PARTIAL,D_I0,D_BOTH,61,15,0,33,1,0,1,7,2,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+all,0,M,FULL,D_I0,D_BOTH,61,38,0,22,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+flagged_left_out,1,M,PARTIAL,D_LS_OC,D_BOTH,60,16,1,40,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+flagged_left_out,1,M,FULL,D_LS_OC,D_BOTH,60,37,0,22,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+flagged_left_out,1,M,PARTIAL,D_LS_OC,D_OC_SM,60,36,1,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+flagged_left_out,1,M,FULL,D_LS_OC,D_OC_SM,60,52,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+flagged_left_out,1,M,PARTIAL,D_LS_OW,D_BOTH,60,8,0,9,0,8,1,31,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+flagged_left_out,1,M,FULL,D_LS_OW,D_BOTH,60,33,0,15,0,4,0,7,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+flagged_left_out,1,M,PARTIAL,D_I0,D_BOTH,60,15,0,32,1,0,1,7,2,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+flagged_left_out,1,M,FULL,D_I0,D_BOTH,60,37,0,22,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

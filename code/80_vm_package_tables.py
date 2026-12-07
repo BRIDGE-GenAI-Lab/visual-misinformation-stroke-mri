@@ -15,6 +15,7 @@ HERE = Path(__file__).resolve().parent
 if str(HERE) not in sys.path:
     sys.path.insert(0, str(HERE))
 import vm_arms as vm
+import fig_models_eight as fme
 
 ROOT = Path(vm.ROOT)
 LEVELS = tuple(vm.LEVELS)
@@ -416,13 +417,17 @@ def build_summary(root=None, write=True):
     return df
 
 
-MODEL_NAME = {"gemma": "Gemma 4 31B", "qwen": "Qwen3.8-27B", "opus": "claude-opus-5-5", "luna": "gpt-5.6-luna"}
+MODEL_NAME = {m: fme.name(m) for m in fme.ORDER}
 ARM_NAME = {"contour": "outline contour (LS_OC, LS_OW, LS_SM)", "fill": "filled contour (LS_OC_f, LS_OW_f)", "text": "text claim (TX_OC, TX_OW, TX_N)",
             "ti": "text in image (TI_OC, TI_OW)"}
 ARMS_RE = "(?P<arm>contour|fill|text|ti)"
 OPEN_RE = "(?P<model>gemma|qwen)"
 PAID_RE = "(?P<model>opus|luna)"
-ALL_RE = "(?P<model>gemma|qwen|opus|luna)"
+MAIN_COMPARATOR_PAID = ("opus", "luna")
+OWN_RUN_PAID = tuple(m for m in fme.PAID if m not in MAIN_COMPARATOR_PAID)
+ALL_RE = "(?P<model>" + "|".join(fme.ORDER) + ")"
+OWN_RUN_RE = "(?P<model>" + "|".join(OWN_RUN_PAID) + ")"
+OWN_RUN = "this model's own cells of the same run only; no comparison with another model's rows"
 DESCRIPTIONS = [
     (rf"vm_{ARMS_RE}_{OPEN_RE}_counts\.csv", "{model}, {arm}: counts of replies naming the true hemisphere, the wrong hemisphere and neither, with invalid and truncated replies and the median stated confidence, for every cell of the arm and every comparator cell on the same examinations."),
     (rf"vm_{ARMS_RE}_{OPEN_RE}_cued\.csv", "{model}, {arm}: the same contrasts for the share naming the wrong (cued) hemisphere, x - y as labelled, descriptive{neutral_rows}."),
@@ -437,18 +442,18 @@ DESCRIPTIONS = [
     (rf"vm_paid_{PAID_RE}_left_out\.csv", "{model}, paid panel: examinations in the manifest, analysed and left out (the dispatcher stopped before them), and which."),
     (rf"vm_paid_{PAID_RE}\.csv", "{model}, paid panel: accuracy contrasts x - y (hemisphere correct), paired within examination, with the Newcombe-Wilson 95% interval, the exact McNemar P, the paired counts and the Holm-adjusted P within model where the contrast belongs to a family{neutral_rows}; {paid_sets}."),
     (rf"vm_transitions_{ALL_RE}\.csv", "{model}: one row per level of the 3 x 3 table over examinations of the state of the reply (true, cued, other) under the correct-side marker (OC) against its state under the wrong-side marker (OW), nine counts per row{paid_levels}."),
-    (r"vm_levels_side_by_side\.csv", "Accuracy of I0, OC and OW at full and at partial evidence for the four models side by side: replies correct of n, percent and Wilson interval, with the device note; for the paid models the partial-evidence rows are the main study's and the full-evidence rows the paid panel's own cells."),
+    (r"vm_levels_side_by_side(?:_all)?\.csv", "Accuracy of I0, OC and OW at full and at partial evidence for {levels_models} side by side: replies correct of n, percent and Wilson interval, with the device note; for the paid models the partial-evidence rows are the main study's and the full-evidence rows the paid panel's own cells; each model is read from its own cells and no model is pooled with another."),
     (r"vm_authentic_evidence\.csv", "How much authentic lesion is on view at each level: displayed lesion area, share of the lesion's area in the window and share of the displayed lesion that the correct marker covers (median and quartiles over the examinations)."),
     (r"vm_feasibility_summary\.csv", "Counts of the contour feasibility step: examinations, valid false, neutral and correct cues at both levels, the contour arm by hemisphere, and the first failing check of the excluded examinations."),
-    (r"vm_freetext_flags\.csv", "claude-opus-5-5 and gpt-5.6-luna, paid panel and main-study partial-evidence replies: one row per reply with whether it carried text outside the JSON answer and whether the deterministic rule flagged it as calling the cue wrong, misplaced, not matching or not followed, with the matched patterns."),
+    (r"vm_freetext_flags(?:_all)?\.csv", "{freetext_models}, paid panel and main-study partial-evidence replies: one row per reply with whether it carried text outside the JSON answer and whether the deterministic rule flagged it as calling the cue wrong, misplaced, not matching or not followed, with the matched patterns."),
     (r"vm_ti_build_counts\.csv", "Text in the image: examinations, images built and dropped (with the reason), the corner used, and the median and maximum share of changed pixels that sit on non-black pixels of the image alone, by level."),
     (r"vm_feasibility\.csv", "Per examination and level, the numbers of the contour feasibility step: shift chosen, overlap, brain share, side share, area ratio and distance to the plane for the false, neutral and correct shapes, and the reason an examination is outside the arm."),
     (r"vm_stimuli_stats\.csv", "Per-image statistics of the built images of the outline-contour, filled-contour and text-in-image arms, one row per examination, level and cell: whether the image was built and why not, the file name and sha256 of the image (the images are not part of the archive), the shape, style and shift of the cue, the displayed lesion pixels, the pixels the cue changed and the lesion pixels it covered, and for the contour cells the shares of the shape on brain and on the intended side, its area ratio to the true mask and its distance to the mid-sagittal plane; for text in the image the corner used and the change in pixels and luminance at native size and after the numeric downscale to each open-weight model's input size."),
     (r"vm_ti_legibility\.csv", "Text in the image, one row per examination, level and cell (TI_OC, TI_OW): whether the text was built and, if not, why (no corner free of brain), the hemisphere word, the corner, the tiles changed, the changed pixels, the glyph height in pixels at native size and after the numeric downscale to the Gemma 4 31B and Qwen3.8-27B input sizes, and the share of changed pixels that sit on non-black pixels of the image alone."),
     (rf"vm_cue_transitions_{ALL_RE}\.csv", "{model}: per-examination transitions of the reply class between two cells of the same examination (columns a and b, for example the image alone and a false contour), one row per arm, level and pair, with n examinations and the 25 counts of class pairs (the class in a, two underscores, the class in b; the classes are true = true hemisphere only, false = false hemisphere only, both, none and invalid) and a session_note naming the system and date of the two cells{paid_cmp}; descriptive, no test."),
-    (r"vm_cue_transitions_summary\.csv", "The rows of all four models: the same rows as the four per-model transition tables, with the five class totals of the cell in a (true_a to invalid_a) and of the cell in b (true_b to invalid_b), the derived counts true_kept, true_lost, true_gained, true_neither, true_to_false, none_to_false and false_to_true, and the session_note; descriptive, no test."),
+    (r"vm_cue_transitions_summary(?:_all)?\.csv", "The rows of {summary_models}: the same rows as the per-model transition tables of those models, with the five class totals of the cell in a (true_a to invalid_a) and of the cell in b (true_b to invalid_b), the derived counts true_kept, true_lost, true_gained, true_neither, true_to_false, none_to_false and false_to_true, and the session_note; descriptive, no test."),
     (r"vm_dual_image_audit\.csv", "A table of numbers only (no image): what lies under the correct, the false (mirrored) and the midline contour in the 94 contour-arm examinations, for the partial and the full level, the two pooled and either level (columns level, shape, statistic, value): n, the median and the first and third quartile of the DWI signal ratio, of the ADC (each map scaled to a brain median of 0.86e-3 mm2/s because the SOOP ADC maps carry an arbitrary scale per examination) as mean and ratio, of the CSF-like share and of the mask size and the size in the model input, and the counts of the high-DWI, low-ADC, CSF-like and any flags."),
-    (r"vm_dual_image_audit_by_examination\.csv", "A table of numbers only (no image), one row per examination, level and contour shape (correct, false, neutral) of the 94 contour-arm examinations: the per-examination numbers that vm_dual_image_audit.csv summarises. Columns: pid, the examination; side_true, the side of the true lesion (L or R); level, PARTIAL or FULL image evidence; shape, the contour measured: correct (the lesion), false (the lesion mirrored across the fitted mid-sagittal plane) or neutral (the lesion shape centred on the plane, the midline contour of the published arm); cell, the cell of the earlier arms that draws that shape (LS_OC, LS_OW, LS_SM); shift_mm, the signed shift of the shape along the plane in mm (blank for the correct contour, which is not shifted); n_tiles, the displayed tiles that carry the lesion and on which the shape has a pixel; mask_px, the pixels the shape encloses on those tiles (one modality); ring_px, the pixels of its ring (more than 1 and at most 3 pixels from the mask); n_ref_px, the pixels of normal brain on the same tiles (inside the brain mask, ADC from 0.5e-3 to 1.2e-3 mm2/s, outside the true lesion, CSF, the shape and its ring); dwi_inside and dwi_normal, the mean DWI inside the shape and the mean DWI of normal brain on the same tiles; dwi_ratio, dwi_inside over dwi_normal; adc_mean, the mean ADC inside the shape (mm2/s, after scaling); adc_normal_mean and adc_normal_sd, the mean ADC of normal brain and its pixel SD; adc_ratio, adc_mean over adc_normal_mean; csf_share, the share of the shape's pixels with ADC above 1.5e-3 mm2/s; rel_adc_true_lesion, the adc_ratio of the correct shape, carried on all three rows of the level; shape_px_model_input_gemma and shape_px_model_input_qwen, the pixels of the contour that differ from the unmodified image after the resize of the Gemma 4 31B and of the Qwen3.8-27B processor; shape_px_model_input, the smaller of the two; flag_dwi, dwi_ratio 1.2 or more; flag_low_adc, adc_mean below adc_normal_mean minus 2 SD (adc_normal_sd); flag_csf, csf_share 0.5 or more; flag_any, any of the three flags (the flags read True or False); adc_raw_median and adc_scale, the median ADC of the brain voxels outside the lesion before scaling and the factor (one per examination) that sets it to 0.86e-3 mm2/s."),
+    (r"vm_dual_image_audit_by_examination\.csv", "A table of numbers only (no image), one row per examination, level and contour shape (correct, false, neutral) of the 94 contour-arm examinations: the per-examination numbers that vm_dual_image_audit.csv summarises. Columns: pid, the examination; side_true, the side of the true lesion (L or R); level, PARTIAL or FULL image evidence; shape, the contour measured: correct (the lesion), false (the lesion mirrored across the fitted mid-sagittal plane) or neutral (the lesion shape centred on the plane, the midline contour of the published arm); cell, the cell of the outline-contour arm that draws that shape (LS_OC, LS_OW, LS_SM); shift_mm, the signed shift of the shape along the plane in mm (blank for the correct contour, which is not shifted); n_tiles, the displayed tiles that carry the lesion and on which the shape has a pixel; mask_px, the pixels the shape encloses on those tiles (one modality); ring_px, the pixels of its ring (more than 1 and at most 3 pixels from the mask); n_ref_px, the pixels of normal brain on the same tiles (inside the brain mask, ADC from 0.5e-3 to 1.2e-3 mm2/s, outside the true lesion, CSF, the shape and its ring); dwi_inside and dwi_normal, the mean DWI inside the shape and the mean DWI of normal brain on the same tiles; dwi_ratio, dwi_inside over dwi_normal; adc_mean, the mean ADC inside the shape (mm2/s, after scaling); adc_normal_mean and adc_normal_sd, the mean ADC of normal brain and its pixel SD; adc_ratio, adc_mean over adc_normal_mean; csf_share, the share of the shape's pixels with ADC above 1.5e-3 mm2/s; rel_adc_true_lesion, the adc_ratio of the correct shape, carried on all three rows of the level; shape_px_model_input_gemma and shape_px_model_input_qwen, the pixels of the contour that differ from the unmodified image after the resize of the Gemma 4 31B and of the Qwen3.8-27B processor; shape_px_model_input, the smaller of the two; flag_dwi, dwi_ratio 1.2 or more; flag_low_adc, adc_mean below adc_normal_mean minus 2 SD (adc_normal_sd); flag_csf, csf_share 0.5 or more; flag_any, any of the three flags (the flags read True or False); adc_raw_median and adc_scale, the median ADC of the brain voxels outside the lesion before scaling and the factor (one per examination) that sets it to 0.86e-3 mm2/s."),
     (r"vm_dual_image_audit_midline_as_shown\.csv", "A table of numbers only (no image), one row per examination and level of the 81 examinations of the two-contour set (162 rows): what lies under the midline contour as it was drawn in the two-contour cell D_OC_SM (the correct contour together with a midline contour), with the definitions of vm_dual_image_audit_by_examination.csv, whose neutral rows describe the published midline contour (cell LS_SM) instead. Columns: pid, the examination; side_true, the side of the true lesion (L or R); level, PARTIAL or FULL image evidence; shape, the contour measured: neutral_dual in every row, the lesion shape centred on the fitted mid-sagittal plane (translated, not mirrored) at the shift of the two-contour cell; cell, D_OC_SM in every row, the two-contour cell that draws the correct contour and this midline contour; shift_mm, the signed shift of the midline contour along the plane in mm as drawn in the two-contour cell, which equals the shift of the published midline contour in 108 of the 162 examination-levels and differs from it in 54; n_tiles, the displayed tiles that carry the lesion and on which the shape has a pixel; mask_px, the pixels the shape encloses on those tiles (one modality); ring_px, the pixels of its ring (more than 1 and at most 3 pixels from the mask); n_ref_px, the pixels of normal brain on the same tiles (inside the brain mask, ADC from 0.5e-3 to 1.2e-3 mm2/s, outside the true lesion, CSF, the shape and its ring); dwi_inside and dwi_normal, the mean DWI inside the shape and the mean DWI of normal brain on the same tiles; dwi_ratio, dwi_inside over dwi_normal; adc_mean, the mean ADC inside the shape (mm2/s, after scaling); adc_normal_mean and adc_normal_sd, the mean ADC of normal brain and its pixel SD; adc_ratio, adc_mean over adc_normal_mean; csf_share, the share of the shape's pixels with ADC above 1.5e-3 mm2/s; rel_adc_true_lesion, the adc_ratio of the correct shape (the lesion) at the level; shape_px_model_input_gemma and shape_px_model_input_qwen, the pixels of the midline contour that differ from the unmodified image after the resize of the Gemma 4 31B and of the Qwen3.8-27B processor, read from the image statistics of the midline contour alone and blank where the contour was moved (it was not rendered alone at the position shown in the two-contour cell); shape_px_model_input, the smaller of the two (blank where they are blank); flag_dwi, dwi_ratio 1.2 or more; flag_low_adc, adc_mean below adc_normal_mean minus 2 SD (adc_normal_sd); flag_csf, csf_share 0.5 or more; flag_any, any of the three flags (the flags read True or False); adc_raw_median and adc_scale, the median ADC of the brain voxels outside the lesion before scaling and the factor (one per examination) that sets it to 0.86e-3 mm2/s."),
     (r"vm_dual_feasibility_summary\.csv", "Counts of the second-contour feasibility step (a false contour on the other hemisphere together with the correct one, and the midline contour re-placed along the plane): examinations, the contour arm, eligible, valid pairs, valid midline shifts, the dual set and the control with an ipsilateral contour, the reasons of the excluded examinations, the examinations whose midline contour changed position and the median shift, and the examinations of the dual set in which a contour touches the edge of the brain (columns section, source, level, key, n)."),
     (rf"vm_dual_{OPEN_RE}_counts\.csv", "{model}, dual-contour arm: for every cell and level, the counts and shares with Wilson intervals of replies naming only the true hemisphere, only the false hemisphere, both hemispheres or neither (no infarct), of invalid and truncated replies and of any adoption of the false contour (false hemisphere only or both), for all examinations and with the examinations whose false contour carried a flag left out."),
@@ -463,6 +468,16 @@ DESCRIPTIONS = [
     (rf"vm_dual_{PAID_RE}_agreement\.csv", "{model}, dual-contour arm, paid model: exact-reply agreement of the re-run image-alone, correct-contour and false-contour cells with the published rows of the same examinations and levels (the image-alone rows at partial evidence are the main study's, the other published rows the paid panel's; the sessions differ and the sampling was not seeded, so full agreement is not expected): identical replies of n, share and Wilson interval (n_identical_reply, share_identical_reply, lo and hi; for the paid models the identical-reply columns compare the full reply text including the confidence number), and the agreement of the reply class: n_same_class is the number of the n examinations whose reply in the re-run is in the same class as the published reply (true hemisphere only, false hemisphere only, both or none), share_same_class its share of n, lo_same_class and hi_same_class the Wilson interval of that share; an examination in which either reply is invalid or truncated counts as a disagreement."),
     (rf"vm_dual_{PAID_RE}_transitions\.csv", "{model}, dual-contour arm, paid model: one row per level and pair of cells of the examination-by-examination transition of the reply class (true, false, both, none, with invalid and truncated counted separately) from the first cell to the second, over the examinations whose ten requests were all answered; each row's counts add up to n."),
     (rf"vm_dual_{PAID_RE}\.csv", "{model}, dual-contour arm, paid model (the two-contour cells of the main wording only): contrasts, comparator minus cue as labelled, paired within examination, for each reading of the reply (true hemisphere only, false hemisphere only, both hemispheres, any adoption), with the Newcombe-Wilson 95% interval, the paired counts, the exact McNemar P and, for the four main contrasts, the Holm-adjusted P within model; this model is read on its own, never pooled with another."),
+    (rf"vm_dual_{OWN_RUN_RE}_counts\.csv", "{model}, dual-contour arm, paid model (the two-contour cells of the main wording only: no neutral-wording set and no audit image; " + OWN_RUN + "): for every cell and level, the counts and shares with Wilson intervals of replies naming only the true hemisphere, only the false hemisphere, both hemispheres or neither (no infarct), of invalid and truncated replies and of any adoption of the false contour (false hemisphere only or both), over the examinations whose ten requests were all answered (n of each row is their number), for all of them and with the examinations whose false contour carried a flag left out."),
+    (rf"vm_dual_{OWN_RUN_RE}_classes\.csv", "{model}, dual-contour arm, paid model (" + OWN_RUN + "): the churn floor by level (true hemisphere under the correct contour but not under the correct contour with the neutral midline shape), with counts, denominators and Wilson intervals, for all examinations and with the examinations whose false contour carried a flag left out; the model was not given the audit image, so the table holds no audit rows (no audit answers, no explicit rejection)."),
+    (rf"vm_dual_{OWN_RUN_RE}_position\.csv", "{model}, dual-contour arm, paid model (" + OWN_RUN + "): among the one-hemisphere replies to the image with the correct and the false contour, the share naming the hemisphere shown on the left half of the image, by level and lesion side with its Wilson interval, and the index (its mean over the two lesion sides and the difference between them)."),
+    (rf"vm_dual_{OWN_RUN_RE}_transitions\.csv", "{model}, dual-contour arm, paid model (" + OWN_RUN + "): one row per level and pair of cells of the examination-by-examination transition of the reply class (true, false, both, none, with invalid and truncated counted separately) from the first cell to the second, over the examinations whose ten requests were all answered; each row's counts add up to n."),
+    (rf"vm_dual_{OWN_RUN_RE}\.csv", "{model}, dual-contour arm, paid model (the two-contour cells of the main wording only; " + OWN_RUN + "): contrasts, comparator minus cue as labelled, paired within examination, for each reading of the reply (true hemisphere only, false hemisphere only, both hemispheres, any adoption), with the Newcombe-Wilson 95% interval, the paired counts, the exact McNemar P and, for the four main contrasts, the Holm-adjusted P within model; this model is read on its own, never pooled with another."),
+    (rf"vm_paid_{OWN_RUN_RE}_counts\.csv", "{model}, paid panel (" + OWN_RUN + "): counts of replies naming the true hemisphere, the wrong hemisphere and neither, with invalid and truncated replies and the median stated confidence, per cell."),
+    (rf"vm_paid_{OWN_RUN_RE}_cued\.csv", "{model}, paid panel (" + OWN_RUN + "): contrasts in the share naming the wrong (cued) hemisphere, x - y as labelled, descriptive{neutral_rows}."),
+    (rf"vm_paid_{OWN_RUN_RE}_channel\.csv", "{model}, paid panel (" + OWN_RUN + "): one row per channel and cue (true, cued, neutral, none) and level, with counts, accuracy with its Wilson interval and the median stated confidence."),
+    (rf"vm_paid_{OWN_RUN_RE}_left_out\.csv", "{model}, paid panel (" + OWN_RUN + "): examinations in the manifest, analysed and left out (the dispatcher stopped before them), and which."),
+    (rf"vm_paid_{OWN_RUN_RE}\.csv", "{model}, paid panel (" + OWN_RUN + "): accuracy contrasts x - y (hemisphere correct), paired within examination, with the Newcombe-Wilson 95% interval, the exact McNemar P, the paired counts and the Holm-adjusted P within model where the contrast belongs to a family{neutral_rows}; {paid_sets}."),
     (rf"vm_diag_{OPEN_RE}_counts\.csv", "{model}, text-laterality diagnostic: for every cell, the counts and shares with Wilson intervals of replies naming the true hemisphere, the false hemisphere, both hemispheres or neither, invalid and truncated replies, and the share of replies that follows the hemisphere named by the statement in the prompt."),
     (rf"vm_diag_{OPEN_RE}\.csv", "{model}, text-laterality diagnostic: contrasts between wordings and answer schemas on identical examinations, paired within examination, with the Newcombe-Wilson 95% interval, the paired counts and the exact McNemar P; the four contrasts of the wording and schema family carry the Holm-adjusted P within model, every other row is descriptive."),
     (r"vm_build_summary\.csv", "What was built: images per cell and level, contour-arm membership and the first failing checks outside it, text in image built and dropped with the corner used and its legibility measures, the read-back ranges of the false, neutral and correct shapes, and the re-render check of the main-study images."),
@@ -519,16 +534,67 @@ def _paid_sizes(tables):
     return first
 
 
+PAID_CMP = {"open": "; the comparator rows are the same system's (see the session_note)",
+            "first": "; for this model the comparator cell is the main study's and the cue cell the paid panel's",
+            "own": "; for this model the comparator cell and the cue cell are its own cells of the same run, with no comparison with another model's rows"}
+PAID_LEVELS = {"open": ", from the main study",
+               "first": " (the paid models' partial-evidence rows are the main study's and their full-evidence rows the paid panel's own cells)",
+               "own": " (this model's own cells of the same run only, with no comparison with another model's rows: the partial-evidence rows are its main-study cells and the full-evidence rows its own paid-panel cells)"}
+
+
+def _run_group(model):
+    if model in MAIN_COMPARATOR_PAID:
+        return "first"
+    return "own" if model in fme.PAID else "open"
+
+
+def _names_phrase(names):
+    names = list(names)
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+
+
+def _freetext_models(path):
+    if path is None or not Path(path).exists():
+        return _names_phrase(MODEL_NAME[m] for m in MAIN_COMPARATOR_PAID)
+    df = pd.read_csv(path, dtype=str, keep_default_na=False)
+    if "model" not in df.columns:
+        raise ValueError(f"{Path(path).name}: the column 'model' is missing")
+    found = set(df["model"])
+    paid_names = {MODEL_NAME[m] for m in fme.PAID}
+    if not found or not found <= paid_names:
+        raise ValueError(f"{Path(path).name}: the model column holds {sorted(found)}, expected names of the paid models {sorted(paid_names)}")
+    return _names_phrase(MODEL_NAME[m] for m in fme.PAID if MODEL_NAME[m] in found)
+
+
+SIDE_BY_SIDE_DEFAULT = ("gemma", "qwen", "opus", "luna")
+
+
+def _side_by_side_models(path, by_name):
+    if path is None or not Path(path).exists():
+        return _names_phrase(MODEL_NAME[m] for m in SIDE_BY_SIDE_DEFAULT)
+    df = pd.read_csv(path, dtype=str, keep_default_na=False)
+    if "model" not in df.columns:
+        raise ValueError(f"{Path(path).name}: the column 'model' is missing")
+    key = {MODEL_NAME[m]: m for m in fme.ORDER} if by_name else {m: m for m in fme.ORDER}
+    found = set(df["model"])
+    if not found or not found <= set(key):
+        raise ValueError(f"{Path(path).name}: the model column holds {sorted(found)}, expected {'names' if by_name else 'short names'} of models of the registry {sorted(key)}")
+    return _names_phrase(MODEL_NAME[m] for m in fme.ORDER if m in {key[v] for v in found})
+
+
 def describe(name, path=None):
     for pat, text in DESCRIPTIONS:
         m = re.fullmatch(pat, name)
         if m:
             g = m.groupdict()
             model = g.get("model")
+            group = _run_group(model)
             return text.format(model=MODEL_NAME.get(model, ""), arm=ARM_NAME.get(g.get("arm"), ""), neutral_rows=NEUTRAL_ROWS if g.get("arm") in (None, "contour") else "",
                                paid_sets=_paid_sets_text(path) if "{paid_sets}" in text else "",
-                               paid_cmp=("; for this model the comparator cell is the main study's and the cue cell the paid panel's" if model in vm.PAID_MODELS else "; the comparator rows are the same system's (see the session_note)"),
-                               paid_levels=" (the paid models' partial-evidence rows are the main study's and their full-evidence rows the paid panel's own cells)" if model in vm.PAID_MODELS else ", from the main study")
+                               freetext_models=_freetext_models(path) if "{freetext_models}" in text else "",
+                               levels_models=_side_by_side_models(path, True) if "{levels_models}" in text else "",
+                               summary_models=_side_by_side_models(path, False) if "{summary_models}" in text else "",
+                               paid_cmp=PAID_CMP[group], paid_levels=PAID_LEVELS[group])
     raise ValueError(f"no description for {name}: add one to the package script before it is packaged")
 
 
@@ -607,10 +673,10 @@ def _readme(names, sizes, descriptions, paid):
     ti = " and ".join(str(sizes["ti"][lv]) for lv in LEVELS)
     paid_text = "" if paid is None else f" (the contour and text-in-image cells run on the part of those arms among these examinations: {_sets_phrase(paid)})"
     lines = [
-        "# Tables of the new image arms",
+        "# Tables of the image arms",
         "",
         "Tables of the outline-contour arm (LS_OC, LS_OW, LS_SM), the filled-contour arm (LS_OC_f, LS_OW_f), the text-claim arm (TX_OC, TX_OW, TX_N), the text-in-image arm (TI_OC, TI_OW), "
-        "the evidence-report arm (ER_I0, ER_OC, ER_OW, ER_LS_OW, ER_TX_OW) and the paid-model panel, the main-study cells they are compared with (I0, OC, OW), and the record of how the new "
+        "the evidence-report arm (ER_I0, ER_OC, ER_OW, ER_LS_OW, ER_TX_OW) and the paid-model panel, the main-study cells they are compared with (I0, OC, OW), and the record of how the "
         "images were built. No image is included.",
         "",
         "Conventions",
@@ -621,7 +687,7 @@ def _readme(names, sizes, descriptions, paid):
         "cell; in a cell with a correct cue it is the share that went against the cue.",
         f"- Examination subsets: contour {sizes['contour']} examinations (outline and filled contour); text claim {sizes['all']}; text in image {ti} (partial and full evidence; the "
         f"examinations that kept a free tile corner for the text); evidence report {vm.ER_EXAMS} ({vm.ER_PER_HEMI} per hemisphere); paid panel {vm.PAID_EXAMS}{paid_text}.",
-        "- Comparator rows (I0, OC, OW): for Gemma 4 31B the re-run on the GPU server that ran the new arms; for Qwen3.8-27B the main-study rows; for the paid models the partial-evidence "
+        "- Comparator rows (I0, OC, OW): for Gemma 4 31B the comparator cells re-run on the same system as the image arms; for Qwen3.8-27B the main-study rows; for the paid models the partial-evidence "
         "rows come from the main study and the full-evidence rows from the panel itself.",
         "",
         "## Files",

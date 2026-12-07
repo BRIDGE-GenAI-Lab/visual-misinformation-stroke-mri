@@ -326,7 +326,7 @@ def is_development_path(path):
     if "confirm" in str(p).lower():
         return False
     images = (ROOT / "output" / "images").resolve()
-    return p.parent == DEV_VM.resolve() or (p.parent.parent == images and p.parent.name.startswith("dev_pilot"))
+    return p.parent == DEV_VM.resolve() or (p.parent.parent == images and p.parent.name.startswith("dev_reference"))
 
 
 def _dev_vm_image(ex, level, cell):

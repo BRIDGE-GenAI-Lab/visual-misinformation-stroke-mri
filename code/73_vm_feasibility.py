@@ -87,7 +87,7 @@ def search_shift(evaluate, shifts, levels):
     return None, trials
 
 
-def n_failed(check):
+def n_unmet(check):
     r = check["reasons"]
     return len(CHECK_REASONS) if ("empty_shape" in r or "no_lesion_tile" in r) else len(r)
 
@@ -95,7 +95,7 @@ def n_failed(check):
 def best_candidate(trials, level):
     best = None
     for s, res in trials:
-        key = (n_failed(res[level]), abs(s))
+        key = (n_unmet(res[level]), abs(s))
         if best is None or key < best[0]:
             best = (key, s, res[level])
     return best[1], best[2]

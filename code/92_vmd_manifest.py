@@ -189,7 +189,7 @@ def load_dev():
     index, index_sha = _read_index(folder / "images_sha256.json", None, "the development image index", "written by the development build, code/91_vmd_build_images.py")
     if integrity.get("new_image_index_sha256") != index_sha:
         raise ValueError(f"the development integrity record names another image index than {_rel(folder / 'images_sha256.json')}")
-    meta = pd.read_csv(_require(intermediate("dev_pilot_manifest.csv")), dtype=str, keep_default_na=False)
+    meta = pd.read_csv(_require(intermediate("dev_reference_manifest.csv")), dtype=str, keep_default_na=False)
     return DevStudy(integrity=integrity, integrity_sha256=sha256_file(folder / "vmd_integrity.json"), index=index, index_sha256=index_sha, folder=folder, meta=meta)
 
 
@@ -326,7 +326,7 @@ def check_dev(dev, main_pids):
     side = dict(exams + controls)
     for pid, g in dev.meta[dev.meta.pid.isin(set(pids))].groupby("pid", sort=False):
         if set(g.side_true) != {side[pid]}:
-            raise ValueError(f"{pid}: the development pilot metadata's side differs from the build record's")
+            raise ValueError(f"{pid}: the development manifest metadata's side differs from the build record's")
 
 
 def _info(arm, study, pids):

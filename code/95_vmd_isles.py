@@ -250,7 +250,7 @@ def _levels(prep, geom, rec, brain, windows):
         found = N.neutral_dual_search(ncase, rec, lvl)
         published = _cue(G["neutral"], "neutral")
         replaced = dict(ok=found["shift_mm"] is not None, shift_mm=found["shift_mm"], clearance_px=found["pair"]["clearance_px"] if found["pair"] else None,
-                        n_failed_candidates=len(found["candidates"]), reasons=[])
+                        n_rejected_candidates=len(found["candidates"]), reasons=[])
         if not replaced["ok"]:
             replaced["reasons"] = ["no_shift_clears_the_correct_contour"] if published["ok"] else (published["reasons"] or ["no_valid_shift"])
         col = _lesion_col(P["true"])
@@ -366,7 +366,7 @@ def judge(rec):
     return stages, why
 
 
-def first_failed_stage(stages):
+def first_unmet_stage(stages):
     for s in STAGES:
         if stages[s] is not True:
             return s
@@ -374,7 +374,7 @@ def first_failed_stage(stages):
 
 
 def first_reason(rec):
-    st = first_failed_stage(rec["stages"])
+    st = first_unmet_stage(rec["stages"])
     if st is None:
         return None
     names = rec["reasons"][st]

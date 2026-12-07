@@ -60,7 +60,7 @@ MODALITIES = SR.MODALITIES
 NOTE = ("Images of the visual-misinformation arms (lesion-shaped contour: LS_OC, LS_OW, LS_SM outline and LS_OC_f, LS_OW_f fill; text in image: TI_OC, TI_OW), PARTIAL and FULL. "
         "{where}")
 NOTE_WHERE = {"CONFIRM": "Confirmation images: read-deny, no investigator opens them; the main-study images I0, OC and OW are in the main study's sealed image folder and are not repeated here.",
-              "DEV": "Development images: viewable; they include I0, OC and OW re-rendered with the main renderer and equal to the development pilot's images."}
+              "DEV": "Development images: viewable; they include I0, OC and OW re-rendered with the main renderer and equal to the development reference images."}
 
 STATS_COLUMNS = (["pid", "side_true", "level", "cell", "built", "reason", "file", "sha256", "shape", "style", "shift_mm", "n_lesion_tiles", "displayed_lesion_px",
                   "n_tiles_with_shape", "changed_px", "overlap_px", "brain_share", "side_share", "area_ratio", "mid_dist_mm", "cover_frac", "mask_px", "ring_px", "true_px",

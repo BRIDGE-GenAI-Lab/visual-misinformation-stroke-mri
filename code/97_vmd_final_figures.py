@@ -143,7 +143,7 @@ def run(src_dir=None, dest_dir=None, check_only=False, out=None, err=None, real=
     except OSError as e:
         for tmp, _ in staged:
             tmp.unlink(missing_ok=True)
-        print(f"FAILED: {e}; no Figure<n> file was changed.", file=err)
+        print(f"ERROR: {e}; no Figure<n> file was changed.", file=err)
         return 2
     for tmp, dst in staged:
         os.replace(tmp, dst)

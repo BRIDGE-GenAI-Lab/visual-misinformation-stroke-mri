@@ -56,9 +56,13 @@ A_PAID_RULE, A_PAID_TEXT = 0.56, 0.58
 A_LABEL_LINE = 0.105
 A_HEAD_GAP = 0.07
 PAID_A_LABEL = "Paid models: comparators run in the same session"
+A_HEADING = "Two contours: correct, false, midline and both"
 KEY_DROP, LEGEND_GAP, LEGEND_TO_B = sd.KEY_DROP, sd.LEGEND_GAP, sd.LEGEND_TO_B
 
 B_LEVEL = sd.B_LEVEL
+B_HEADING = "False contour alone, not beside the correct contour (partial evidence)"
+A_TO_B_EXTRA = 0.14
+RULE_ABOVE_B = 0.24
 B_PER_ROW = 4
 B_LEFT, B_RIGHT, B_GAP = sd.B_LEFT, sd.B_RIGHT, sd.B_GAP
 B_TITLE_DROP = 0.52
@@ -257,7 +261,7 @@ def _panel_a(fig, data, models, H, y0, rec):
                      clip_on=False, linespacing=1.15)
         t.set_gid(f"a|label|{SET_NAME}|{cell}")
     x_end = A_LEFT + len(models) * w + (len(models) - 1) * A_GAP
-    head = fig.text((A_LEFT + x_end) / 2 / W, 1 - (y0 - head_rule - 0.01) / H, "Main-study wording", fontsize=7, fontweight="bold", ha="center", va="bottom")
+    head = fig.text((A_LEFT + x_end) / 2 / W, 1 - (y0 - head_rule - 0.01) / H, A_HEADING, fontsize=7, fontweight="bold", ha="center", va="bottom")
     head.set_gid(f"a|{SET_NAME}|header")
     fig.add_artist(Line2D([A_LEFT / W, x_end / W], [1 - (y0 - head_rule) / H] * 2, transform=fig.transFigure, color="#999999", linewidth=0.5, solid_capstyle="butt"))
     paid = _paid(models)
@@ -325,7 +329,7 @@ def _panel_b(fig, data, models, H, y0, cell, rec):
                 markeredgewidth=0.4, linestyle="None")
     mk.set_gid(f"b|level|{level}|mark")
     fig.add_artist(mk)
-    t = fig.text(0.40 / W, 1 - (y0 - 0.04) / H, st["label"], fontsize=7, fontweight="bold", color=st["text"], ha="left", va="center")
+    t = fig.text(0.40 / W, 1 - (y0 - 0.04) / H, B_HEADING, fontsize=7, fontweight="bold", color=st["text"], ha="left", va="center")
     t.set_gid(f"b|level|{level}")
     measure = vd._measure_figure()
     for r_off, row, (p_top, p_label, _, wrapped) in plan:
@@ -394,7 +398,7 @@ def build_eight_figure(data):
         h_ax = vd._axes_height()
         y_a = a_top_in(models)
         y_leg = y_a + h_ax + LEGEND_GAP
-        y_b = y_leg + LEGEND_TO_B
+        y_b = y_leg + LEGEND_TO_B + A_TO_B_EXTRA
         H = y_b + _b_plan(data, models, cell)[1]
         fig = plt.figure(figsize=(W, H))
         rec = {"models": models, "bars": [], "columns": [], "matrices": [], "session_labels": [], "tables_read": list(data["tables_read"])}
@@ -411,6 +415,9 @@ def build_eight_figure(data):
                                 markeredgewidth=0.4, linestyle="None") for lv in LEVELS]
         fig.legend(level_handles, [LEVEL_STYLE[lv]["label"] for lv in LEVELS], loc="upper left", bbox_to_anchor=(A_LEFT / W, 1 - (y_a + h_ax + KEY_DROP) / H), ncol=2,
                    frameon=False, fontsize=SMALL_PT, handlelength=1.0, columnspacing=1.6, handletextpad=0.5, borderaxespad=0.0, borderpad=0.0)
+        rule = Line2D([0.0, (W - B_RIGHT) / W], [1 - (y_b - RULE_ABOVE_B) / H] * 2, transform=fig.transFigure, color="#999999", linewidth=0.5, solid_capstyle="butt")
+        rule.set_gid("ab|rule")
+        fig.add_artist(rule)
         fig.text(0.0, 1 - (y_b - 0.12) / H, "b", fontsize=LETTER_PT, fontweight="bold", ha="left", va="top")
         _panel_b(fig, data, models, H, y_b, cell, rec)
         fig.canvas.draw()

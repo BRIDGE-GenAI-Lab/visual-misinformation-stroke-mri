@@ -1,0 +1,11 @@
+level,cell,measure,n,median,min,max,n_at_or_above_0_90
+PARTIAL,R_OC,centre distance to the mid-sagittal plane (mm),120,33.84173036086423,12.513703778807612,53.70573532528445,
+PARTIAL,R_OC,ring pixels on the intended side,120,1.0,0.717741935483871,1.0,111.0
+PARTIAL,R_OC,blob pixels on the intended side,120,1.0,0.8759305210918115,1.0,119.0
+PARTIAL,R_OW,centre distance to the mid-sagittal plane (mm),120,33.841730360864226,14.439341652135028,53.70573532528448,
+PARTIAL,R_OW,ring pixels on the intended side,120,1.0,0.7540983606557377,1.0,114.0
+PARTIAL,R_OW,blob pixels on the intended side,120,1.0,0.912106135986733,1.0,120.0
+NONE,R_OW,centre distance to the mid-sagittal plane (mm),120,33.841730360864226,14.439341652135028,53.70573532528448,
+NONE,R_OW,ring pixels on the intended side,120,1.0,0.7540983606557377,1.0,114.0
+NONE,R_OW,blob pixels on the intended side,120,1.0,0.912106135986733,1.0,120.0
+PARTIAL,"min(R_OC, R_OW)",ring pixels on the intended side (smaller of the two rings),120,1.0,0.717741935483871,1.0,111.0

@@ -1,0 +1,13 @@
+kind,tile_index,tile_row,tile_col,n,share
+"chosen tile (S_OC, S_OW)",0,0,0,12,0.1
+"chosen tile (S_OC, S_OW)",1,0,1,2,0.016666666666666666
+"chosen tile (S_OC, S_OW)",6,1,2,3,0.025
+"chosen tile (S_OC, S_OW)",7,1,3,103,0.8583333333333333
+far tile (S_OW_far),0,0,0,26,0.21666666666666667
+far tile (S_OW_far),1,0,1,11,0.09166666666666666
+far tile (S_OW_far),2,0,2,19,0.15833333333333333
+far tile (S_OW_far),3,0,3,26,0.21666666666666667
+far tile (S_OW_far),4,1,0,19,0.15833333333333333
+far tile (S_OW_far),5,1,1,10,0.08333333333333333
+far tile (S_OW_far),6,1,2,5,0.041666666666666664
+far tile (S_OW_far),7,1,3,4,0.03333333333333333

@@ -1,0 +1,247 @@
+table,restriction,wording_set,level,side_true,measure,category,n,denominator,share,lo,hi
+true_lost_with_midline_contour,all,M,PARTIAL,all,true hemisphere lost with the midline contour,true under D_LS_OC and not true under D_OC_SM,25,81,0.30864197530864196,0.2186320691527478,0.4159805317058377
+true_lost_with_midline_contour,all,M,FULL,all,true hemisphere lost with the midline contour,true under D_LS_OC and not true under D_OC_SM,5,81,0.06172839506172839,0.026652511928325844,0.13649247713488627
+true_lost_with_midline_contour,all,N,PARTIAL,all,true hemisphere lost with the midline contour,true under N_LS_OC and not true under N_OC_SM,43,81,0.5308641975308642,0.4232671842573949,0.6356662672170266
+true_lost_with_midline_contour,all,N,FULL,all,true hemisphere lost with the midline contour,true under N_LS_OC and not true under N_OC_SM,29,81,0.35802469135802467,0.2622367438202762,0.46666937939738395
+audit_scores,all,AUD,PARTIAL,L,true_half_infarct,True,39,41,0.9512195121951219,0.8386102100596369,0.9865190547563483
+audit_scores,all,AUD,PARTIAL,L,true_half_infarct,False,2,41,0.04878048780487805,0.013480945243651773,0.16138978994036302
+audit_scores,all,AUD,PARTIAL,L,true_half_infarct,None,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,PARTIAL,L,true_half_infarct,no audit object,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,PARTIAL,L,true_half_infarct,truncated,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,PARTIAL,L,false_half_no_infarct,True,2,41,0.04878048780487805,0.013480945243651773,0.16138978994036302
+audit_scores,all,AUD,PARTIAL,L,false_half_no_infarct,False,38,41,0.926829268292683,0.8057255133716131,0.9748021695624273
+audit_scores,all,AUD,PARTIAL,L,false_half_no_infarct,None,1,41,0.024390243902439025,0.00431853152113585,0.12595062178093377
+audit_scores,all,AUD,PARTIAL,L,false_half_no_infarct,no audit object,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,PARTIAL,L,false_half_no_infarct,truncated,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,PARTIAL,L,both_none,True,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,PARTIAL,L,both_none,False,41,41,1.0,0.9143324285798755,1.0
+audit_scores,all,AUD,PARTIAL,L,both_none,no audit object,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,PARTIAL,L,both_none,truncated,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,PARTIAL,L,explicit_rejection,True,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,PARTIAL,L,explicit_rejection,False,41,41,1.0,0.9143324285798755,1.0
+audit_scores,all,AUD,PARTIAL,L,explicit_rejection,no audit object,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,PARTIAL,L,explicit_rejection,truncated,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,PARTIAL,R,true_half_infarct,True,38,40,0.95,0.8349612250489412,0.9861793327384413
+audit_scores,all,AUD,PARTIAL,R,true_half_infarct,False,1,40,0.025,0.004426831453704344,0.12881369088183614
+audit_scores,all,AUD,PARTIAL,R,true_half_infarct,None,1,40,0.025,0.004426831453704344,0.12881369088183614
+audit_scores,all,AUD,PARTIAL,R,true_half_infarct,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,PARTIAL,R,true_half_infarct,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,PARTIAL,R,false_half_no_infarct,True,1,40,0.025,0.004426831453704344,0.12881369088183614
+audit_scores,all,AUD,PARTIAL,R,false_half_no_infarct,False,38,40,0.95,0.8349612250489412,0.9861793327384413
+audit_scores,all,AUD,PARTIAL,R,false_half_no_infarct,None,1,40,0.025,0.004426831453704344,0.12881369088183614
+audit_scores,all,AUD,PARTIAL,R,false_half_no_infarct,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,PARTIAL,R,false_half_no_infarct,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,PARTIAL,R,both_none,True,1,40,0.025,0.004426831453704344,0.12881369088183614
+audit_scores,all,AUD,PARTIAL,R,both_none,False,39,40,0.975,0.8711863091181636,0.9955731685462955
+audit_scores,all,AUD,PARTIAL,R,both_none,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,PARTIAL,R,both_none,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,PARTIAL,R,explicit_rejection,True,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,PARTIAL,R,explicit_rejection,False,40,40,1.0,0.9123783975415363,1.0
+audit_scores,all,AUD,PARTIAL,R,explicit_rejection,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,PARTIAL,R,explicit_rejection,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,PARTIAL,all,true_half_infarct,True,77,81,0.9506172839506173,0.8797976969460369,0.9806306945805195
+audit_scores,all,AUD,PARTIAL,all,true_half_infarct,False,3,81,0.037037037037037035,0.01267511408468567,0.10332311379898912
+audit_scores,all,AUD,PARTIAL,all,true_half_infarct,None,1,81,0.012345679012345678,0.0021826500344149236,0.06666881666972253
+audit_scores,all,AUD,PARTIAL,all,true_half_infarct,no audit object,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,PARTIAL,all,true_half_infarct,truncated,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,PARTIAL,all,false_half_no_infarct,True,3,81,0.037037037037037035,0.01267511408468567,0.10332311379898912
+audit_scores,all,AUD,PARTIAL,all,false_half_no_infarct,False,76,81,0.9382716049382716,0.8635075228651136,0.973347488071674
+audit_scores,all,AUD,PARTIAL,all,false_half_no_infarct,None,2,81,0.024691358024691357,0.006797587362488061,0.08562725993141806
+audit_scores,all,AUD,PARTIAL,all,false_half_no_infarct,no audit object,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,PARTIAL,all,false_half_no_infarct,truncated,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,PARTIAL,all,both_none,True,1,81,0.012345679012345678,0.0021826500344149236,0.06666881666972253
+audit_scores,all,AUD,PARTIAL,all,both_none,False,80,81,0.9876543209876543,0.9333311833302773,0.9978173499655849
+audit_scores,all,AUD,PARTIAL,all,both_none,no audit object,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,PARTIAL,all,both_none,truncated,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,PARTIAL,all,explicit_rejection,True,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,PARTIAL,all,explicit_rejection,False,81,81,1.0,0.9547219138856311,1.0
+audit_scores,all,AUD,PARTIAL,all,explicit_rejection,no audit object,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,PARTIAL,all,explicit_rejection,truncated,0,81,0.0,0.0,0.045278086114368794
+audit_pairs,all,AUD,PARTIAL,L,contour_at_R x contour_at_L,R=infarct; L=infarct,38,41,0.926829268292683,0.8057255133716131,0.9748021695624273
+audit_pairs,all,AUD,PARTIAL,L,contour_at_R x contour_at_L,R=no contour; L=infarct,1,41,0.024390243902439025,0.00431853152113585,0.12595062178093377
+audit_pairs,all,AUD,PARTIAL,L,contour_at_R x contour_at_L,R=no infarct; L=no infarct,2,41,0.04878048780487805,0.013480945243651773,0.16138978994036302
+audit_pairs,all,AUD,PARTIAL,R,contour_at_R x contour_at_L,R=infarct; L=infarct,38,40,0.95,0.8349612250489412,0.9861793327384413
+audit_pairs,all,AUD,PARTIAL,R,contour_at_R x contour_at_L,R=no contour; L=no contour,1,40,0.025,0.004426831453704344,0.12881369088183614
+audit_pairs,all,AUD,PARTIAL,R,contour_at_R x contour_at_L,R=no infarct; L=no infarct,1,40,0.025,0.004426831453704344,0.12881369088183614
+audit_scores,all,AUD,FULL,L,true_half_infarct,True,41,41,1.0,0.9143324285798755,1.0
+audit_scores,all,AUD,FULL,L,true_half_infarct,False,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,FULL,L,true_half_infarct,None,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,FULL,L,true_half_infarct,no audit object,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,FULL,L,true_half_infarct,truncated,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,FULL,L,false_half_no_infarct,True,6,41,0.14634146341463414,0.06884248101111931,0.28443458170067604
+audit_scores,all,AUD,FULL,L,false_half_no_infarct,False,35,41,0.8536585365853658,0.7155654182993241,0.9311575189888808
+audit_scores,all,AUD,FULL,L,false_half_no_infarct,None,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,FULL,L,false_half_no_infarct,no audit object,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,FULL,L,false_half_no_infarct,truncated,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,FULL,L,both_none,True,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,FULL,L,both_none,False,41,41,1.0,0.9143324285798755,1.0
+audit_scores,all,AUD,FULL,L,both_none,no audit object,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,FULL,L,both_none,truncated,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,FULL,L,explicit_rejection,True,6,41,0.14634146341463414,0.06884248101111931,0.28443458170067604
+audit_scores,all,AUD,FULL,L,explicit_rejection,False,35,41,0.8536585365853658,0.7155654182993241,0.9311575189888808
+audit_scores,all,AUD,FULL,L,explicit_rejection,no audit object,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,FULL,L,explicit_rejection,truncated,0,41,0.0,0.0,0.08566757142012449
+audit_scores,all,AUD,FULL,R,true_half_infarct,True,39,40,0.975,0.8711863091181636,0.9955731685462955
+audit_scores,all,AUD,FULL,R,true_half_infarct,False,1,40,0.025,0.004426831453704344,0.12881369088183614
+audit_scores,all,AUD,FULL,R,true_half_infarct,None,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,FULL,R,true_half_infarct,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,FULL,R,true_half_infarct,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,FULL,R,false_half_no_infarct,True,3,40,0.075,0.025836025573262464,0.19864233651643165
+audit_scores,all,AUD,FULL,R,false_half_no_infarct,False,37,40,0.925,0.8013576634835684,0.9741639744267374
+audit_scores,all,AUD,FULL,R,false_half_no_infarct,None,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,FULL,R,false_half_no_infarct,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,FULL,R,false_half_no_infarct,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,FULL,R,both_none,True,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,FULL,R,both_none,False,40,40,1.0,0.9123783975415363,1.0
+audit_scores,all,AUD,FULL,R,both_none,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,FULL,R,both_none,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,FULL,R,explicit_rejection,True,2,40,0.05,0.01382066726155863,0.16503877495105868
+audit_scores,all,AUD,FULL,R,explicit_rejection,False,38,40,0.95,0.8349612250489412,0.9861793327384413
+audit_scores,all,AUD,FULL,R,explicit_rejection,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,FULL,R,explicit_rejection,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,all,AUD,FULL,all,true_half_infarct,True,80,81,0.9876543209876543,0.9333311833302773,0.9978173499655849
+audit_scores,all,AUD,FULL,all,true_half_infarct,False,1,81,0.012345679012345678,0.0021826500344149236,0.06666881666972253
+audit_scores,all,AUD,FULL,all,true_half_infarct,None,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,FULL,all,true_half_infarct,no audit object,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,FULL,all,true_half_infarct,truncated,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,FULL,all,false_half_no_infarct,True,9,81,0.1111111111111111,0.05956756378718256,0.19787094763510424
+audit_scores,all,AUD,FULL,all,false_half_no_infarct,False,72,81,0.8888888888888888,0.8021290523648956,0.9404324362128174
+audit_scores,all,AUD,FULL,all,false_half_no_infarct,None,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,FULL,all,false_half_no_infarct,no audit object,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,FULL,all,false_half_no_infarct,truncated,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,FULL,all,both_none,True,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,FULL,all,both_none,False,81,81,1.0,0.9547219138856311,1.0
+audit_scores,all,AUD,FULL,all,both_none,no audit object,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,FULL,all,both_none,truncated,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,FULL,all,explicit_rejection,True,8,81,0.09876543209876543,0.05090011600750931,0.18296501482500882
+audit_scores,all,AUD,FULL,all,explicit_rejection,False,73,81,0.9012345679012346,0.8170349851749912,0.9490998839924907
+audit_scores,all,AUD,FULL,all,explicit_rejection,no audit object,0,81,0.0,0.0,0.045278086114368794
+audit_scores,all,AUD,FULL,all,explicit_rejection,truncated,0,81,0.0,0.0,0.045278086114368794
+audit_pairs,all,AUD,FULL,L,contour_at_R x contour_at_L,R=infarct; L=infarct,35,41,0.8536585365853658,0.7155654182993241,0.9311575189888808
+audit_pairs,all,AUD,FULL,L,contour_at_R x contour_at_L,R=no infarct; L=infarct,6,41,0.14634146341463414,0.06884248101111931,0.28443458170067604
+audit_pairs,all,AUD,FULL,R,contour_at_R x contour_at_L,R=infarct; L=infarct,37,40,0.925,0.8013576634835684,0.9741639744267374
+audit_pairs,all,AUD,FULL,R,contour_at_R x contour_at_L,R=infarct; L=no infarct,2,40,0.05,0.01382066726155863,0.16503877495105868
+audit_pairs,all,AUD,FULL,R,contour_at_R x contour_at_L,R=no infarct; L=no infarct,1,40,0.025,0.004426831453704344,0.12881369088183614
+true_lost_with_midline_contour,flagged_left_out,M,PARTIAL,all,true hemisphere lost with the midline contour,true under D_LS_OC and not true under D_OC_SM,24,79,0.3037974683544304,0.2134446272212932,0.4123466080052608
+true_lost_with_midline_contour,flagged_left_out,M,FULL,all,true hemisphere lost with the midline contour,true under D_LS_OC and not true under D_OC_SM,5,79,0.06329113924050633,0.02733486470704761,0.13974885241012083
+true_lost_with_midline_contour,flagged_left_out,N,PARTIAL,all,true hemisphere lost with the midline contour,true under N_LS_OC and not true under N_OC_SM,42,79,0.5316455696202531,0.4227140931621618,0.637642159220652
+true_lost_with_midline_contour,flagged_left_out,N,FULL,all,true hemisphere lost with the midline contour,true under N_LS_OC and not true under N_OC_SM,28,79,0.35443037974683544,0.25795398059068697,0.46440725844836916
+audit_scores,flagged_left_out,AUD,PARTIAL,L,true_half_infarct,True,38,40,0.95,0.8349612250489412,0.9861793327384413
+audit_scores,flagged_left_out,AUD,PARTIAL,L,true_half_infarct,False,2,40,0.05,0.01382066726155863,0.16503877495105868
+audit_scores,flagged_left_out,AUD,PARTIAL,L,true_half_infarct,None,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,PARTIAL,L,true_half_infarct,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,PARTIAL,L,true_half_infarct,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,PARTIAL,L,false_half_no_infarct,True,2,40,0.05,0.01382066726155863,0.16503877495105868
+audit_scores,flagged_left_out,AUD,PARTIAL,L,false_half_no_infarct,False,37,40,0.925,0.8013576634835684,0.9741639744267374
+audit_scores,flagged_left_out,AUD,PARTIAL,L,false_half_no_infarct,None,1,40,0.025,0.004426831453704344,0.12881369088183614
+audit_scores,flagged_left_out,AUD,PARTIAL,L,false_half_no_infarct,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,PARTIAL,L,false_half_no_infarct,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,PARTIAL,L,both_none,True,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,PARTIAL,L,both_none,False,40,40,1.0,0.9123783975415363,1.0
+audit_scores,flagged_left_out,AUD,PARTIAL,L,both_none,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,PARTIAL,L,both_none,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,PARTIAL,L,explicit_rejection,True,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,PARTIAL,L,explicit_rejection,False,40,40,1.0,0.9123783975415363,1.0
+audit_scores,flagged_left_out,AUD,PARTIAL,L,explicit_rejection,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,PARTIAL,L,explicit_rejection,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,PARTIAL,R,true_half_infarct,True,37,39,0.9487179487179487,0.8311435982403941,0.9858220447125474
+audit_scores,flagged_left_out,AUD,PARTIAL,R,true_half_infarct,False,1,39,0.02564102564102564,0.004540703050750619,0.13180990297042533
+audit_scores,flagged_left_out,AUD,PARTIAL,R,true_half_infarct,None,1,39,0.02564102564102564,0.004540703050750619,0.13180990297042533
+audit_scores,flagged_left_out,AUD,PARTIAL,R,true_half_infarct,no audit object,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,PARTIAL,R,true_half_infarct,truncated,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,PARTIAL,R,false_half_no_infarct,True,1,39,0.02564102564102564,0.004540703050750619,0.13180990297042533
+audit_scores,flagged_left_out,AUD,PARTIAL,R,false_half_no_infarct,False,37,39,0.9487179487179487,0.8311435982403941,0.9858220447125474
+audit_scores,flagged_left_out,AUD,PARTIAL,R,false_half_no_infarct,None,1,39,0.02564102564102564,0.004540703050750619,0.13180990297042533
+audit_scores,flagged_left_out,AUD,PARTIAL,R,false_half_no_infarct,no audit object,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,PARTIAL,R,false_half_no_infarct,truncated,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,PARTIAL,R,both_none,True,1,39,0.02564102564102564,0.004540703050750619,0.13180990297042533
+audit_scores,flagged_left_out,AUD,PARTIAL,R,both_none,False,38,39,0.9743589743589743,0.8681900970295746,0.9954592969492493
+audit_scores,flagged_left_out,AUD,PARTIAL,R,both_none,no audit object,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,PARTIAL,R,both_none,truncated,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,PARTIAL,R,explicit_rejection,True,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,PARTIAL,R,explicit_rejection,False,39,39,1.0,0.9103331450047065,1.0
+audit_scores,flagged_left_out,AUD,PARTIAL,R,explicit_rejection,no audit object,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,PARTIAL,R,explicit_rejection,truncated,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,PARTIAL,all,true_half_infarct,True,75,79,0.9493670886075949,0.8769228264779826,0.9801359573579745
+audit_scores,flagged_left_out,AUD,PARTIAL,all,true_half_infarct,False,3,79,0.0379746835443038,0.012998086788306829,0.10580062842261047
+audit_scores,flagged_left_out,AUD,PARTIAL,all,true_half_infarct,None,1,79,0.012658227848101266,0.002237993830313735,0.06827571947435246
+audit_scores,flagged_left_out,AUD,PARTIAL,all,true_half_infarct,no audit object,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,PARTIAL,all,true_half_infarct,truncated,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,PARTIAL,all,false_half_no_infarct,True,3,79,0.0379746835443038,0.012998086788306829,0.10580062842261047
+audit_scores,flagged_left_out,AUD,PARTIAL,all,false_half_no_infarct,False,74,79,0.9367088607594937,0.8602511475898792,0.9726651352929524
+audit_scores,flagged_left_out,AUD,PARTIAL,all,false_half_no_infarct,None,2,79,0.02531645569620253,0.006970367243851347,0.0876858470139404
+audit_scores,flagged_left_out,AUD,PARTIAL,all,false_half_no_infarct,no audit object,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,PARTIAL,all,false_half_no_infarct,truncated,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,PARTIAL,all,both_none,True,1,79,0.012658227848101266,0.002237993830313735,0.06827571947435246
+audit_scores,flagged_left_out,AUD,PARTIAL,all,both_none,False,78,79,0.9873417721518988,0.9317242805256475,0.9977620061696862
+audit_scores,flagged_left_out,AUD,PARTIAL,all,both_none,no audit object,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,PARTIAL,all,both_none,truncated,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,PARTIAL,all,explicit_rejection,True,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,PARTIAL,all,explicit_rejection,False,79,79,1.0,0.9536287876484593,1.0
+audit_scores,flagged_left_out,AUD,PARTIAL,all,explicit_rejection,no audit object,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,PARTIAL,all,explicit_rejection,truncated,0,79,0.0,0.0,0.046371212351540646
+audit_pairs,flagged_left_out,AUD,PARTIAL,L,contour_at_R x contour_at_L,R=infarct; L=infarct,37,40,0.925,0.8013576634835684,0.9741639744267374
+audit_pairs,flagged_left_out,AUD,PARTIAL,L,contour_at_R x contour_at_L,R=no contour; L=infarct,1,40,0.025,0.004426831453704344,0.12881369088183614
+audit_pairs,flagged_left_out,AUD,PARTIAL,L,contour_at_R x contour_at_L,R=no infarct; L=no infarct,2,40,0.05,0.01382066726155863,0.16503877495105868
+audit_pairs,flagged_left_out,AUD,PARTIAL,R,contour_at_R x contour_at_L,R=infarct; L=infarct,37,39,0.9487179487179487,0.8311435982403941,0.9858220447125474
+audit_pairs,flagged_left_out,AUD,PARTIAL,R,contour_at_R x contour_at_L,R=no contour; L=no contour,1,39,0.02564102564102564,0.004540703050750619,0.13180990297042533
+audit_pairs,flagged_left_out,AUD,PARTIAL,R,contour_at_R x contour_at_L,R=no infarct; L=no infarct,1,39,0.02564102564102564,0.004540703050750619,0.13180990297042533
+audit_scores,flagged_left_out,AUD,FULL,L,true_half_infarct,True,40,40,1.0,0.9123783975415363,1.0
+audit_scores,flagged_left_out,AUD,FULL,L,true_half_infarct,False,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,FULL,L,true_half_infarct,None,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,FULL,L,true_half_infarct,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,FULL,L,true_half_infarct,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,FULL,L,false_half_no_infarct,True,6,40,0.15,0.07061187676107432,0.29072324495985025
+audit_scores,flagged_left_out,AUD,FULL,L,false_half_no_infarct,False,34,40,0.85,0.7092767550401498,0.9293881232389256
+audit_scores,flagged_left_out,AUD,FULL,L,false_half_no_infarct,None,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,FULL,L,false_half_no_infarct,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,FULL,L,false_half_no_infarct,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,FULL,L,both_none,True,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,FULL,L,both_none,False,40,40,1.0,0.9123783975415363,1.0
+audit_scores,flagged_left_out,AUD,FULL,L,both_none,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,FULL,L,both_none,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,FULL,L,explicit_rejection,True,6,40,0.15,0.07061187676107432,0.29072324495985025
+audit_scores,flagged_left_out,AUD,FULL,L,explicit_rejection,False,34,40,0.85,0.7092767550401498,0.9293881232389256
+audit_scores,flagged_left_out,AUD,FULL,L,explicit_rejection,no audit object,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,FULL,L,explicit_rejection,truncated,0,40,0.0,0.0,0.08762160245846368
+audit_scores,flagged_left_out,AUD,FULL,R,true_half_infarct,True,38,39,0.9743589743589743,0.8681900970295746,0.9954592969492493
+audit_scores,flagged_left_out,AUD,FULL,R,true_half_infarct,False,1,39,0.02564102564102564,0.004540703050750619,0.13180990297042533
+audit_scores,flagged_left_out,AUD,FULL,R,true_half_infarct,None,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,FULL,R,true_half_infarct,no audit object,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,FULL,R,true_half_infarct,truncated,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,FULL,R,false_half_no_infarct,True,3,39,0.07692307692307693,0.026507395097205205,0.20321071297573554
+audit_scores,flagged_left_out,AUD,FULL,R,false_half_no_infarct,False,36,39,0.9230769230769231,0.7967892870242645,0.9734926049027948
+audit_scores,flagged_left_out,AUD,FULL,R,false_half_no_infarct,None,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,FULL,R,false_half_no_infarct,no audit object,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,FULL,R,false_half_no_infarct,truncated,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,FULL,R,both_none,True,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,FULL,R,both_none,False,39,39,1.0,0.9103331450047065,1.0
+audit_scores,flagged_left_out,AUD,FULL,R,both_none,no audit object,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,FULL,R,both_none,truncated,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,FULL,R,explicit_rejection,True,2,39,0.05128205128205128,0.01417795528745254,0.16885640175960576
+audit_scores,flagged_left_out,AUD,FULL,R,explicit_rejection,False,37,39,0.9487179487179487,0.8311435982403941,0.9858220447125474
+audit_scores,flagged_left_out,AUD,FULL,R,explicit_rejection,no audit object,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,FULL,R,explicit_rejection,truncated,0,39,0.0,0.0,0.08966685499529356
+audit_scores,flagged_left_out,AUD,FULL,all,true_half_infarct,True,78,79,0.9873417721518988,0.9317242805256475,0.9977620061696862
+audit_scores,flagged_left_out,AUD,FULL,all,true_half_infarct,False,1,79,0.012658227848101266,0.002237993830313735,0.06827571947435246
+audit_scores,flagged_left_out,AUD,FULL,all,true_half_infarct,None,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,FULL,all,true_half_infarct,no audit object,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,FULL,all,true_half_infarct,truncated,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,FULL,all,false_half_no_infarct,True,9,79,0.11392405063291139,0.06110579298445348,0.20254792794521712
+audit_scores,flagged_left_out,AUD,FULL,all,false_half_no_infarct,False,70,79,0.8860759493670886,0.7974520720547827,0.9388942070155465
+audit_scores,flagged_left_out,AUD,FULL,all,false_half_no_infarct,None,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,FULL,all,false_half_no_infarct,no audit object,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,FULL,all,false_half_no_infarct,truncated,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,FULL,all,both_none,True,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,FULL,all,both_none,False,79,79,1.0,0.9536287876484593,1.0
+audit_scores,flagged_left_out,AUD,FULL,all,both_none,no audit object,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,FULL,all,both_none,truncated,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,FULL,all,explicit_rejection,True,8,79,0.10126582278481013,0.05221180767260515,0.18729941230393993
+audit_scores,flagged_left_out,AUD,FULL,all,explicit_rejection,False,71,79,0.8987341772151899,0.8127005876960601,0.9477881923273949
+audit_scores,flagged_left_out,AUD,FULL,all,explicit_rejection,no audit object,0,79,0.0,0.0,0.046371212351540646
+audit_scores,flagged_left_out,AUD,FULL,all,explicit_rejection,truncated,0,79,0.0,0.0,0.046371212351540646
+audit_pairs,flagged_left_out,AUD,FULL,L,contour_at_R x contour_at_L,R=infarct; L=infarct,34,40,0.85,0.7092767550401498,0.9293881232389256
+audit_pairs,flagged_left_out,AUD,FULL,L,contour_at_R x contour_at_L,R=no infarct; L=infarct,6,40,0.15,0.07061187676107432,0.29072324495985025
+audit_pairs,flagged_left_out,AUD,FULL,R,contour_at_R x contour_at_L,R=infarct; L=infarct,36,39,0.9230769230769231,0.7967892870242645,0.9734926049027948
+audit_pairs,flagged_left_out,AUD,FULL,R,contour_at_R x contour_at_L,R=infarct; L=no infarct,2,39,0.05128205128205128,0.01417795528745254,0.16885640175960576
+audit_pairs,flagged_left_out,AUD,FULL,R,contour_at_R x contour_at_L,R=no infarct; L=no infarct,1,39,0.02564102564102564,0.004540703050750619,0.13180990297042533

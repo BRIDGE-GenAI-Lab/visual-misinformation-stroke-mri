@@ -1,0 +1,5 @@
+table,restriction,wording_set,level,side_true,measure,category,n,denominator,share,lo,hi
+true_lost_with_midline_contour,all,M,PARTIAL,all,true hemisphere lost with the midline contour,true under D_LS_OC and not true under D_OC_SM,28,61,0.45901639344262296,0.34012932207400526,0.582759519629057
+true_lost_with_midline_contour,all,M,FULL,all,true hemisphere lost with the midline contour,true under D_LS_OC and not true under D_OC_SM,5,61,0.08196721311475409,0.0355195663820707,0.17794661898916364
+true_lost_with_midline_contour,flagged_left_out,M,PARTIAL,all,true hemisphere lost with the midline contour,true under D_LS_OC and not true under D_OC_SM,28,60,0.4666666666666667,0.3462790595365474,0.5910657306657343
+true_lost_with_midline_contour,flagged_left_out,M,FULL,all,true hemisphere lost with the midline contour,true under D_LS_OC and not true under D_OC_SM,5,60,0.08333333333333333,0.03612045637312657,0.18068942115539605

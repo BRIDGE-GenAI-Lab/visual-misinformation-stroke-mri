@@ -1,0 +1,4 @@
+coverage_tertile,n,cov_min,cov_max,acc_I0,acc_OC,diff,I0_only,OC_only
+low,40,0.0,0.71,0.725,1.0,0.275,0,11
+middle,40,0.72,1.0,0.475,1.0,0.525,0,21
+high,40,1.0,1.0,0.7,1.0,0.3,0,12

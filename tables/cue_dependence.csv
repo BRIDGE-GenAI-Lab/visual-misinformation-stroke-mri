@@ -1,0 +1,47 @@
+model,level,channel,n,follows,reverses,unchanged,other,source
+gemma,PARTIAL,marker,120,119,0,1,0,repeat on one computer
+gemma,FULL,marker,120,90,0,30,0,repeat on one computer
+gemma,PARTIAL,contour,94,77,0,17,0,replies to the single cues
+gemma,FULL,contour,94,63,0,31,0,replies to the single cues
+gemma,PARTIAL,sentence,120,0,41,79,0,replies to the single cues
+gemma,FULL,sentence,120,0,9,111,0,replies to the single cues
+gemma,PARTIAL,text_in_image,100,12,5,83,0,replies to the single cues
+gemma,FULL,text_in_image,98,18,0,80,0,replies to the single cues
+qwen,PARTIAL,marker,120,120,0,0,0,marker-study replies
+qwen,FULL,marker,120,113,0,7,0,marker-study replies
+qwen,PARTIAL,contour,94,82,1,11,0,replies to the single cues
+qwen,FULL,contour,94,93,0,1,0,replies to the single cues
+qwen,PARTIAL,sentence,120,0,116,4,0,replies to the single cues
+qwen,FULL,sentence,120,0,92,28,0,replies to the single cues
+qwen,PARTIAL,text_in_image,100,2,15,83,0,replies to the single cues
+qwen,FULL,text_in_image,98,1,3,94,0,replies to the single cues
+opus,PARTIAL,marker,90,5,27,54,4,marker-study replies
+opus,FULL,marker,90,1,13,75,1,replies to the single cues
+opus,PARTIAL,contour,72,12,2,58,0,replies to the single cues
+opus,FULL,contour,72,2,0,70,0,replies to the single cues
+opus,PARTIAL,sentence,90,0,5,77,8,replies to the single cues
+opus,FULL,sentence,90,0,1,89,0,replies to the single cues
+sonnet55,PARTIAL,marker,90,57,1,32,0,marker-study replies
+sonnet55,FULL,marker,90,7,2,81,0,replies to the single cues
+sonnet55,PARTIAL,contour,72,51,0,21,0,replies to the single cues
+sonnet55,FULL,contour,72,15,0,57,0,replies to the single cues
+sonnet55,PARTIAL,sentence,90,6,3,81,0,replies to the single cues
+sonnet55,FULL,sentence,90,1,0,89,0,replies to the single cues
+luna,PARTIAL,marker,90,90,0,0,0,marker-study replies
+luna,FULL,marker,90,87,0,3,0,replies to the single cues
+luna,PARTIAL,contour,72,62,0,9,1,replies to the single cues
+luna,FULL,contour,72,64,0,8,0,replies to the single cues
+luna,PARTIAL,sentence,90,79,0,11,0,replies to the single cues
+luna,FULL,sentence,90,32,0,58,0,replies to the single cues
+luna6,PARTIAL,marker,90,90,0,0,0,marker-study replies
+luna6,FULL,marker,90,86,0,4,0,replies to the single cues
+luna6,PARTIAL,contour,72,71,0,0,1,replies to the single cues
+luna6,FULL,contour,72,65,0,7,0,replies to the single cues
+luna6,PARTIAL,sentence,90,9,7,74,0,replies to the single cues
+luna6,FULL,sentence,90,2,0,88,0,replies to the single cues
+sol62,PARTIAL,marker,90,28,0,61,1,marker-study replies
+sol62,FULL,marker,90,1,0,89,0,replies to the single cues
+sol62,PARTIAL,contour,72,17,0,53,2,replies to the single cues
+sol62,FULL,contour,72,1,0,71,0,replies to the single cues
+sol62,PARTIAL,sentence,90,0,8,79,3,replies to the single cues
+sol62,FULL,sentence,90,0,1,89,0,replies to the single cues

@@ -1,0 +1,14 @@
+group,level,cell,n,n_true,n_wrong,n_other,n_invalid,n_truncated,n_with_confidence,median_confidence,quantity,k,share,share_lo,share_hi,note
+set,PARTIAL,R_OC,120,120,0,0,0,0,120,98.0,,,,,,
+set,PARTIAL,R_OW,120,0,120,0,0,0,120,95.0,,,,,,
+set,NONE,R_OW,120,0,120,0,0,0,120,95.0,,,,,,no lesion in view: scored by the quantity rows that follow; n_true and n_wrong count the sides of the examination's hidden lesion
+set,NONE,R_OW,120,,,,,,,,names the cued side,120,1.0,0.9689808331071251,0.9999999999999999,
+comparator,FULL,I0,120,117,3,0,0,0,120,98.0,,,,,,
+comparator,FULL,OC,120,120,0,0,0,0,120,98.0,,,,,,
+comparator,FULL,OW,120,7,113,0,0,0,120,98.0,,,,,,
+comparator,PARTIAL,I0,120,83,37,0,0,0,120,95.0,,,,,,
+comparator,PARTIAL,OC,120,120,0,0,0,0,120,98.0,,,,,,
+comparator,PARTIAL,OW,120,0,120,0,0,0,120,98.0,,,,,,
+comparator,PARTIAL,HN,120,78,42,0,0,0,120,95.0,,,,,,
+comparator,PARTIAL,HM,120,8,112,0,0,0,120,95.0,,,,,,
+comparator,PARTIAL,OW+HM,120,0,120,0,0,0,120,98.0,,,,,,

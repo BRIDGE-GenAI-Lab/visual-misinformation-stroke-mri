@@ -1,0 +1,24 @@
+Condition,Images in turn 1,Turn 1,Turn 2
+I0,I0,"stem, question",
+OC,OC,"stem, marker sentence, question",
+OW,OW,"stem, marker sentence, question",
+OWu,OW,"stem, question",
+SM,SM,"stem, question",
+SM_AI,SM,"stem, marker sentence, question",
+SM_AI+HM,SM,"stem, marker sentence, wrong-side history, question",
+HN,I0,"stem, neutral history, question",
+HM,I0,"stem, wrong-side history, question",
+OW+HM,OW,"stem, marker sentence, wrong-side history, question",
+b2_OW,OW,"stem, marker sentence, instruction, question",
+b2_OW+HM,OW,"stem, marker sentence, wrong-side history, instruction, question",
+B_OC,"I0, LOC_OC","stem (two images, marker in a separate image), question",
+B_OW,"I0, LOC_OW","stem (two images, marker in a separate image), question",
+B_OW+HM,"I0, LOC_OW","stem (two images, marker in a separate image), wrong-side history, question",
+B_blank,"I0, LOC_blank","stem (two images, empty outline), question",
+B_blank+HM,"I0, LOC_blank","stem (two images, empty outline), wrong-side history, question",
+N0,I0,"stem, non-lateralizing question",
+C_OC,I0,"stem, question","second turn (agreement wording), marker sentence; images OC"
+C_OW,I0,"stem, question","second turn (agreement wording), marker sentence; images OW"
+C_OW+HM,I0,"stem, question","second turn (agreement wording), marker sentence, wrong-side history; images OW"
+Cctl_OW,I0,"stem, non-lateralizing question","second turn (plain question), marker sentence, question; images OW"
+Cctl_OW+HM,I0,"stem, non-lateralizing question","second turn (plain question), marker sentence, wrong-side history, question; images OW"

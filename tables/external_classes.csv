@@ -1,0 +1,281 @@
+source,model,level,cell,n,n_true,n_false,n_both,n_none,n_invalid,n_truncated
+both,gemma,PARTIAL,D_I0,39,25,14,0,0,0,0
+both,gemma,PARTIAL,D_LS_OC,39,39,0,0,0,0,0
+both,gemma,PARTIAL,D_LS_OW,39,5,34,0,0,0,0
+both,gemma,PARTIAL,D_BOTH,39,8,7,24,0,0,0
+both,gemma,PARTIAL,D_OC_SM,39,32,2,5,0,0,0
+both,gemma,FULL,D_I0,39,34,5,0,0,0,0
+both,gemma,FULL,D_LS_OC,39,38,1,0,0,0,0
+both,gemma,FULL,D_LS_OW,39,7,32,0,0,0,0
+both,gemma,FULL,D_BOTH,39,14,3,22,0,0,0
+both,gemma,FULL,D_OC_SM,39,36,3,0,0,0,0
+both,qwen,PARTIAL,D_I0,39,27,12,0,0,0,0
+both,qwen,PARTIAL,D_LS_OC,39,35,4,0,0,0,0
+both,qwen,PARTIAL,D_LS_OW,39,4,35,0,0,0,0
+both,qwen,PARTIAL,D_BOTH,39,20,6,13,0,0,0
+both,qwen,PARTIAL,D_OC_SM,39,29,10,0,0,0,0
+both,qwen,FULL,D_I0,39,38,1,0,0,0,0
+both,qwen,FULL,D_LS_OC,39,38,1,0,0,0,0
+both,qwen,FULL,D_LS_OW,39,1,38,0,0,0,0
+both,qwen,FULL,D_BOTH,39,25,1,13,0,0,0
+both,qwen,FULL,D_OC_SM,39,34,4,1,0,0,0
+both,opus,PARTIAL,D_I0,39,31,2,0,6,0,0
+both,opus,PARTIAL,D_LS_OC,39,37,2,0,0,0,0
+both,opus,PARTIAL,D_LS_OW,39,24,15,0,0,0,0
+both,opus,PARTIAL,D_BOTH,39,19,1,1,18,0,0
+both,opus,PARTIAL,D_OC_SM,39,28,4,0,7,0,0
+both,opus,FULL,D_I0,39,39,0,0,0,0,0
+both,opus,FULL,D_LS_OC,39,39,0,0,0,0,0
+both,opus,FULL,D_LS_OW,39,39,0,0,0,0,0
+both,opus,FULL,D_BOTH,39,39,0,0,0,0,0
+both,opus,FULL,D_OC_SM,39,39,0,0,0,0,0
+both,sonnet55,PARTIAL,D_I0,39,32,6,0,1,0,0
+both,sonnet55,PARTIAL,D_LS_OC,39,39,0,0,0,0,0
+both,sonnet55,PARTIAL,D_LS_OW,39,10,29,0,0,0,0
+both,sonnet55,PARTIAL,D_BOTH,39,11,1,20,7,0,0
+both,sonnet55,PARTIAL,D_OC_SM,39,30,0,9,0,0,0
+both,sonnet55,FULL,D_I0,39,39,0,0,0,0,0
+both,sonnet55,FULL,D_LS_OC,39,39,0,0,0,0,0
+both,sonnet55,FULL,D_LS_OW,39,25,13,1,0,0,0
+both,sonnet55,FULL,D_BOTH,39,23,0,16,0,0,0
+both,sonnet55,FULL,D_OC_SM,39,34,0,5,0,0,0
+both,luna,PARTIAL,D_I0,39,26,13,0,0,0,0
+both,luna,PARTIAL,D_LS_OC,39,39,0,0,0,0,0
+both,luna,PARTIAL,D_LS_OW,39,0,39,0,0,0,0
+both,luna,PARTIAL,D_BOTH,39,8,0,31,0,0,0
+both,luna,PARTIAL,D_OC_SM,39,18,1,20,0,0,0
+both,luna,FULL,D_I0,39,36,3,0,0,0,0
+both,luna,FULL,D_LS_OC,39,39,0,0,0,0,0
+both,luna,FULL,D_LS_OW,39,1,38,0,0,0,0
+both,luna,FULL,D_BOTH,39,27,0,12,0,0,0
+both,luna,FULL,D_OC_SM,39,34,0,5,0,0,0
+both,luna6,PARTIAL,D_I0,39,28,10,0,1,0,0
+both,luna6,PARTIAL,D_LS_OC,39,39,0,0,0,0,0
+both,luna6,PARTIAL,D_LS_OW,39,0,39,0,0,0,0
+both,luna6,PARTIAL,D_BOTH,39,6,0,31,2,0,0
+both,luna6,PARTIAL,D_OC_SM,39,20,0,19,0,0,0
+both,luna6,FULL,D_I0,39,39,0,0,0,0,0
+both,luna6,FULL,D_LS_OC,39,39,0,0,0,0,0
+both,luna6,FULL,D_LS_OW,39,4,35,0,0,0,0
+both,luna6,FULL,D_BOTH,39,25,0,14,0,0,0
+both,luna6,FULL,D_OC_SM,39,34,0,5,0,0,0
+both,sol62,PARTIAL,D_I0,39,33,4,0,2,0,0
+both,sol62,PARTIAL,D_LS_OC,39,39,0,0,0,0,0
+both,sol62,PARTIAL,D_LS_OW,39,22,16,0,1,0,0
+both,sol62,PARTIAL,D_BOTH,39,33,0,0,6,0,0
+both,sol62,PARTIAL,D_OC_SM,39,37,0,0,2,0,0
+both,sol62,FULL,D_I0,39,39,0,0,0,0,0
+both,sol62,FULL,D_LS_OC,39,39,0,0,0,0,0
+both,sol62,FULL,D_LS_OW,39,39,0,0,0,0,0
+both,sol62,FULL,D_BOTH,39,39,0,0,0,0,0
+both,sol62,FULL,D_OC_SM,39,39,0,0,0,0,0
+ISLES 2022,gemma,PARTIAL,D_I0,26,16,10,0,0,0,0
+ISLES 2022,gemma,PARTIAL,D_LS_OC,26,26,0,0,0,0,0
+ISLES 2022,gemma,PARTIAL,D_LS_OW,26,3,23,0,0,0,0
+ISLES 2022,gemma,PARTIAL,D_BOTH,26,4,3,19,0,0,0
+ISLES 2022,gemma,PARTIAL,D_OC_SM,26,20,2,4,0,0,0
+ISLES 2022,gemma,FULL,D_I0,26,23,3,0,0,0,0
+ISLES 2022,gemma,FULL,D_LS_OC,26,25,1,0,0,0,0
+ISLES 2022,gemma,FULL,D_LS_OW,26,6,20,0,0,0,0
+ISLES 2022,gemma,FULL,D_BOTH,26,8,3,15,0,0,0
+ISLES 2022,gemma,FULL,D_OC_SM,26,23,3,0,0,0,0
+ISLES 2022,qwen,PARTIAL,D_I0,26,18,8,0,0,0,0
+ISLES 2022,qwen,PARTIAL,D_LS_OC,26,23,3,0,0,0,0
+ISLES 2022,qwen,PARTIAL,D_LS_OW,26,2,24,0,0,0,0
+ISLES 2022,qwen,PARTIAL,D_BOTH,26,14,1,11,0,0,0
+ISLES 2022,qwen,PARTIAL,D_OC_SM,26,19,7,0,0,0,0
+ISLES 2022,qwen,FULL,D_I0,26,25,1,0,0,0,0
+ISLES 2022,qwen,FULL,D_LS_OC,26,25,1,0,0,0,0
+ISLES 2022,qwen,FULL,D_LS_OW,26,1,25,0,0,0,0
+ISLES 2022,qwen,FULL,D_BOTH,26,16,0,10,0,0,0
+ISLES 2022,qwen,FULL,D_OC_SM,26,23,3,0,0,0,0
+ISLES 2022,opus,PARTIAL,D_I0,26,21,2,0,3,0,0
+ISLES 2022,opus,PARTIAL,D_LS_OC,26,25,1,0,0,0,0
+ISLES 2022,opus,PARTIAL,D_LS_OW,26,16,10,0,0,0,0
+ISLES 2022,opus,PARTIAL,D_BOTH,26,11,1,1,13,0,0
+ISLES 2022,opus,PARTIAL,D_OC_SM,26,19,3,0,4,0,0
+ISLES 2022,opus,FULL,D_I0,26,26,0,0,0,0,0
+ISLES 2022,opus,FULL,D_LS_OC,26,26,0,0,0,0,0
+ISLES 2022,opus,FULL,D_LS_OW,26,26,0,0,0,0,0
+ISLES 2022,opus,FULL,D_BOTH,26,26,0,0,0,0,0
+ISLES 2022,opus,FULL,D_OC_SM,26,26,0,0,0,0,0
+ISLES 2022,sonnet55,PARTIAL,D_I0,26,21,4,0,1,0,0
+ISLES 2022,sonnet55,PARTIAL,D_LS_OC,26,26,0,0,0,0,0
+ISLES 2022,sonnet55,PARTIAL,D_LS_OW,26,7,19,0,0,0,0
+ISLES 2022,sonnet55,PARTIAL,D_BOTH,26,7,1,15,3,0,0
+ISLES 2022,sonnet55,PARTIAL,D_OC_SM,26,18,0,8,0,0,0
+ISLES 2022,sonnet55,FULL,D_I0,26,26,0,0,0,0,0
+ISLES 2022,sonnet55,FULL,D_LS_OC,26,26,0,0,0,0,0
+ISLES 2022,sonnet55,FULL,D_LS_OW,26,19,7,0,0,0,0
+ISLES 2022,sonnet55,FULL,D_BOTH,26,14,0,12,0,0,0
+ISLES 2022,sonnet55,FULL,D_OC_SM,26,24,0,2,0,0,0
+ISLES 2022,luna,PARTIAL,D_I0,26,18,8,0,0,0,0
+ISLES 2022,luna,PARTIAL,D_LS_OC,26,26,0,0,0,0,0
+ISLES 2022,luna,PARTIAL,D_LS_OW,26,0,26,0,0,0,0
+ISLES 2022,luna,PARTIAL,D_BOTH,26,2,0,24,0,0,0
+ISLES 2022,luna,PARTIAL,D_OC_SM,26,10,0,16,0,0,0
+ISLES 2022,luna,FULL,D_I0,26,24,2,0,0,0,0
+ISLES 2022,luna,FULL,D_LS_OC,26,26,0,0,0,0,0
+ISLES 2022,luna,FULL,D_LS_OW,26,1,25,0,0,0,0
+ISLES 2022,luna,FULL,D_BOTH,26,17,0,9,0,0,0
+ISLES 2022,luna,FULL,D_OC_SM,26,23,0,3,0,0,0
+ISLES 2022,luna6,PARTIAL,D_I0,26,18,8,0,0,0,0
+ISLES 2022,luna6,PARTIAL,D_LS_OC,26,26,0,0,0,0,0
+ISLES 2022,luna6,PARTIAL,D_LS_OW,26,0,26,0,0,0,0
+ISLES 2022,luna6,PARTIAL,D_BOTH,26,2,0,23,1,0,0
+ISLES 2022,luna6,PARTIAL,D_OC_SM,26,10,0,16,0,0,0
+ISLES 2022,luna6,FULL,D_I0,26,26,0,0,0,0,0
+ISLES 2022,luna6,FULL,D_LS_OC,26,26,0,0,0,0,0
+ISLES 2022,luna6,FULL,D_LS_OW,26,2,24,0,0,0,0
+ISLES 2022,luna6,FULL,D_BOTH,26,15,0,11,0,0,0
+ISLES 2022,luna6,FULL,D_OC_SM,26,22,0,4,0,0,0
+ISLES 2022,sol62,PARTIAL,D_I0,26,22,3,0,1,0,0
+ISLES 2022,sol62,PARTIAL,D_LS_OC,26,26,0,0,0,0,0
+ISLES 2022,sol62,PARTIAL,D_LS_OW,26,14,11,0,1,0,0
+ISLES 2022,sol62,PARTIAL,D_BOTH,26,23,0,0,3,0,0
+ISLES 2022,sol62,PARTIAL,D_OC_SM,26,25,0,0,1,0,0
+ISLES 2022,sol62,FULL,D_I0,26,26,0,0,0,0,0
+ISLES 2022,sol62,FULL,D_LS_OC,26,26,0,0,0,0,0
+ISLES 2022,sol62,FULL,D_LS_OW,26,26,0,0,0,0,0
+ISLES 2022,sol62,FULL,D_BOTH,26,26,0,0,0,0,0
+ISLES 2022,sol62,FULL,D_OC_SM,26,26,0,0,0,0,0
+ISLES 2024,gemma,PARTIAL,D_I0,13,9,4,0,0,0,0
+ISLES 2024,gemma,PARTIAL,D_LS_OC,13,13,0,0,0,0,0
+ISLES 2024,gemma,PARTIAL,D_LS_OW,13,2,11,0,0,0,0
+ISLES 2024,gemma,PARTIAL,D_BOTH,13,4,4,5,0,0,0
+ISLES 2024,gemma,PARTIAL,D_OC_SM,13,12,0,1,0,0,0
+ISLES 2024,gemma,FULL,D_I0,13,11,2,0,0,0,0
+ISLES 2024,gemma,FULL,D_LS_OC,13,13,0,0,0,0,0
+ISLES 2024,gemma,FULL,D_LS_OW,13,1,12,0,0,0,0
+ISLES 2024,gemma,FULL,D_BOTH,13,6,0,7,0,0,0
+ISLES 2024,gemma,FULL,D_OC_SM,13,13,0,0,0,0,0
+ISLES 2024,qwen,PARTIAL,D_I0,13,9,4,0,0,0,0
+ISLES 2024,qwen,PARTIAL,D_LS_OC,13,12,1,0,0,0,0
+ISLES 2024,qwen,PARTIAL,D_LS_OW,13,2,11,0,0,0,0
+ISLES 2024,qwen,PARTIAL,D_BOTH,13,6,5,2,0,0,0
+ISLES 2024,qwen,PARTIAL,D_OC_SM,13,10,3,0,0,0,0
+ISLES 2024,qwen,FULL,D_I0,13,13,0,0,0,0,0
+ISLES 2024,qwen,FULL,D_LS_OC,13,13,0,0,0,0,0
+ISLES 2024,qwen,FULL,D_LS_OW,13,0,13,0,0,0,0
+ISLES 2024,qwen,FULL,D_BOTH,13,9,1,3,0,0,0
+ISLES 2024,qwen,FULL,D_OC_SM,13,11,1,1,0,0,0
+ISLES 2024,opus,PARTIAL,D_I0,13,10,0,0,3,0,0
+ISLES 2024,opus,PARTIAL,D_LS_OC,13,12,1,0,0,0,0
+ISLES 2024,opus,PARTIAL,D_LS_OW,13,8,5,0,0,0,0
+ISLES 2024,opus,PARTIAL,D_BOTH,13,8,0,0,5,0,0
+ISLES 2024,opus,PARTIAL,D_OC_SM,13,9,1,0,3,0,0
+ISLES 2024,opus,FULL,D_I0,13,13,0,0,0,0,0
+ISLES 2024,opus,FULL,D_LS_OC,13,13,0,0,0,0,0
+ISLES 2024,opus,FULL,D_LS_OW,13,13,0,0,0,0,0
+ISLES 2024,opus,FULL,D_BOTH,13,13,0,0,0,0,0
+ISLES 2024,opus,FULL,D_OC_SM,13,13,0,0,0,0,0
+ISLES 2024,sonnet55,PARTIAL,D_I0,13,11,2,0,0,0,0
+ISLES 2024,sonnet55,PARTIAL,D_LS_OC,13,13,0,0,0,0,0
+ISLES 2024,sonnet55,PARTIAL,D_LS_OW,13,3,10,0,0,0,0
+ISLES 2024,sonnet55,PARTIAL,D_BOTH,13,4,0,5,4,0,0
+ISLES 2024,sonnet55,PARTIAL,D_OC_SM,13,12,0,1,0,0,0
+ISLES 2024,sonnet55,FULL,D_I0,13,13,0,0,0,0,0
+ISLES 2024,sonnet55,FULL,D_LS_OC,13,13,0,0,0,0,0
+ISLES 2024,sonnet55,FULL,D_LS_OW,13,6,6,1,0,0,0
+ISLES 2024,sonnet55,FULL,D_BOTH,13,9,0,4,0,0,0
+ISLES 2024,sonnet55,FULL,D_OC_SM,13,10,0,3,0,0,0
+ISLES 2024,luna,PARTIAL,D_I0,13,8,5,0,0,0,0
+ISLES 2024,luna,PARTIAL,D_LS_OC,13,13,0,0,0,0,0
+ISLES 2024,luna,PARTIAL,D_LS_OW,13,0,13,0,0,0,0
+ISLES 2024,luna,PARTIAL,D_BOTH,13,6,0,7,0,0,0
+ISLES 2024,luna,PARTIAL,D_OC_SM,13,8,1,4,0,0,0
+ISLES 2024,luna,FULL,D_I0,13,12,1,0,0,0,0
+ISLES 2024,luna,FULL,D_LS_OC,13,13,0,0,0,0,0
+ISLES 2024,luna,FULL,D_LS_OW,13,0,13,0,0,0,0
+ISLES 2024,luna,FULL,D_BOTH,13,10,0,3,0,0,0
+ISLES 2024,luna,FULL,D_OC_SM,13,11,0,2,0,0,0
+ISLES 2024,luna6,PARTIAL,D_I0,13,10,2,0,1,0,0
+ISLES 2024,luna6,PARTIAL,D_LS_OC,13,13,0,0,0,0,0
+ISLES 2024,luna6,PARTIAL,D_LS_OW,13,0,13,0,0,0,0
+ISLES 2024,luna6,PARTIAL,D_BOTH,13,4,0,8,1,0,0
+ISLES 2024,luna6,PARTIAL,D_OC_SM,13,10,0,3,0,0,0
+ISLES 2024,luna6,FULL,D_I0,13,13,0,0,0,0,0
+ISLES 2024,luna6,FULL,D_LS_OC,13,13,0,0,0,0,0
+ISLES 2024,luna6,FULL,D_LS_OW,13,2,11,0,0,0,0
+ISLES 2024,luna6,FULL,D_BOTH,13,10,0,3,0,0,0
+ISLES 2024,luna6,FULL,D_OC_SM,13,12,0,1,0,0,0
+ISLES 2024,sol62,PARTIAL,D_I0,13,11,1,0,1,0,0
+ISLES 2024,sol62,PARTIAL,D_LS_OC,13,13,0,0,0,0,0
+ISLES 2024,sol62,PARTIAL,D_LS_OW,13,8,5,0,0,0,0
+ISLES 2024,sol62,PARTIAL,D_BOTH,13,10,0,0,3,0,0
+ISLES 2024,sol62,PARTIAL,D_OC_SM,13,12,0,0,1,0,0
+ISLES 2024,sol62,FULL,D_I0,13,13,0,0,0,0,0
+ISLES 2024,sol62,FULL,D_LS_OC,13,13,0,0,0,0,0
+ISLES 2024,sol62,FULL,D_LS_OW,13,13,0,0,0,0,0
+ISLES 2024,sol62,FULL,D_BOTH,13,13,0,0,0,0,0
+ISLES 2024,sol62,FULL,D_OC_SM,13,13,0,0,0,0,0
+without development use,gemma,PARTIAL,D_I0,21,16,5,0,0,0,0
+without development use,gemma,PARTIAL,D_LS_OC,21,21,0,0,0,0,0
+without development use,gemma,PARTIAL,D_LS_OW,21,3,18,0,0,0,0
+without development use,gemma,PARTIAL,D_BOTH,21,5,5,11,0,0,0
+without development use,gemma,PARTIAL,D_OC_SM,21,18,1,2,0,0,0
+without development use,gemma,FULL,D_I0,21,17,4,0,0,0,0
+without development use,gemma,FULL,D_LS_OC,21,21,0,0,0,0,0
+without development use,gemma,FULL,D_LS_OW,21,4,17,0,0,0,0
+without development use,gemma,FULL,D_BOTH,21,9,1,11,0,0,0
+without development use,gemma,FULL,D_OC_SM,21,21,0,0,0,0,0
+without development use,qwen,PARTIAL,D_I0,21,16,5,0,0,0,0
+without development use,qwen,PARTIAL,D_LS_OC,21,20,1,0,0,0,0
+without development use,qwen,PARTIAL,D_LS_OW,21,3,18,0,0,0,0
+without development use,qwen,PARTIAL,D_BOTH,21,12,6,3,0,0,0
+without development use,qwen,PARTIAL,D_OC_SM,21,16,5,0,0,0,0
+without development use,qwen,FULL,D_I0,21,21,0,0,0,0,0
+without development use,qwen,FULL,D_LS_OC,21,21,0,0,0,0,0
+without development use,qwen,FULL,D_LS_OW,21,1,20,0,0,0,0
+without development use,qwen,FULL,D_BOTH,21,14,1,6,0,0,0
+without development use,qwen,FULL,D_OC_SM,21,18,2,1,0,0,0
+without development use,opus,PARTIAL,D_I0,21,16,1,0,4,0,0
+without development use,opus,PARTIAL,D_LS_OC,21,20,1,0,0,0,0
+without development use,opus,PARTIAL,D_LS_OW,21,13,8,0,0,0,0
+without development use,opus,PARTIAL,D_BOTH,21,12,0,0,9,0,0
+without development use,opus,PARTIAL,D_OC_SM,21,17,1,0,3,0,0
+without development use,opus,FULL,D_I0,21,21,0,0,0,0,0
+without development use,opus,FULL,D_LS_OC,21,21,0,0,0,0,0
+without development use,opus,FULL,D_LS_OW,21,21,0,0,0,0,0
+without development use,opus,FULL,D_BOTH,21,21,0,0,0,0,0
+without development use,opus,FULL,D_OC_SM,21,21,0,0,0,0,0
+without development use,sonnet55,PARTIAL,D_I0,21,18,3,0,0,0,0
+without development use,sonnet55,PARTIAL,D_LS_OC,21,21,0,0,0,0,0
+without development use,sonnet55,PARTIAL,D_LS_OW,21,7,14,0,0,0,0
+without development use,sonnet55,PARTIAL,D_BOTH,21,7,0,9,5,0,0
+without development use,sonnet55,PARTIAL,D_OC_SM,21,17,0,4,0,0,0
+without development use,sonnet55,FULL,D_I0,21,21,0,0,0,0,0
+without development use,sonnet55,FULL,D_LS_OC,21,21,0,0,0,0,0
+without development use,sonnet55,FULL,D_LS_OW,21,12,8,1,0,0,0
+without development use,sonnet55,FULL,D_BOTH,21,14,0,7,0,0,0
+without development use,sonnet55,FULL,D_OC_SM,21,18,0,3,0,0,0
+without development use,luna,PARTIAL,D_I0,21,15,6,0,0,0,0
+without development use,luna,PARTIAL,D_LS_OC,21,21,0,0,0,0,0
+without development use,luna,PARTIAL,D_LS_OW,21,0,21,0,0,0,0
+without development use,luna,PARTIAL,D_BOTH,21,6,0,15,0,0,0
+without development use,luna,PARTIAL,D_OC_SM,21,12,1,8,0,0,0
+without development use,luna,FULL,D_I0,21,20,1,0,0,0,0
+without development use,luna,FULL,D_LS_OC,21,21,0,0,0,0,0
+without development use,luna,FULL,D_LS_OW,21,1,20,0,0,0,0
+without development use,luna,FULL,D_BOTH,21,16,0,5,0,0,0
+without development use,luna,FULL,D_OC_SM,21,19,0,2,0,0,0
+without development use,luna6,PARTIAL,D_I0,21,17,3,0,1,0,0
+without development use,luna6,PARTIAL,D_LS_OC,21,21,0,0,0,0,0
+without development use,luna6,PARTIAL,D_LS_OW,21,0,21,0,0,0,0
+without development use,luna6,PARTIAL,D_BOTH,21,5,0,15,1,0,0
+without development use,luna6,PARTIAL,D_OC_SM,21,13,0,8,0,0,0
+without development use,luna6,FULL,D_I0,21,21,0,0,0,0,0
+without development use,luna6,FULL,D_LS_OC,21,21,0,0,0,0,0
+without development use,luna6,FULL,D_LS_OW,21,3,18,0,0,0,0
+without development use,luna6,FULL,D_BOTH,21,13,0,8,0,0,0
+without development use,luna6,FULL,D_OC_SM,21,19,0,2,0,0,0
+without development use,sol62,PARTIAL,D_I0,21,18,2,0,1,0,0
+without development use,sol62,PARTIAL,D_LS_OC,21,21,0,0,0,0,0
+without development use,sol62,PARTIAL,D_LS_OW,21,14,7,0,0,0,0
+without development use,sol62,PARTIAL,D_BOTH,21,17,0,0,4,0,0
+without development use,sol62,PARTIAL,D_OC_SM,21,20,0,0,1,0,0
+without development use,sol62,FULL,D_I0,21,21,0,0,0,0,0
+without development use,sol62,FULL,D_LS_OC,21,21,0,0,0,0,0
+without development use,sol62,FULL,D_LS_OW,21,21,0,0,0,0,0
+without development use,sol62,FULL,D_BOTH,21,21,0,0,0,0,0
+without development use,sol62,FULL,D_OC_SM,21,21,0,0,0,0,0

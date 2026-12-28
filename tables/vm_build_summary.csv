@@ -1,0 +1,138 @@
+section,level,cell,n_examinations,n_images,quantity,value,note
+images_built,PARTIAL,LS_OC,94,94,images built,94,
+images_built,PARTIAL,LS_OW,94,94,images built,94,
+images_built,PARTIAL,LS_SM,94,94,images built,94,
+images_built,PARTIAL,LS_OC_f,94,94,images built,94,
+images_built,PARTIAL,LS_OW_f,94,94,images built,94,
+images_built,PARTIAL,TI_OC,100,100,images built,100,
+images_built,PARTIAL,TI_OW,100,100,images built,100,
+images_built,FULL,LS_OC,94,94,images built,94,
+images_built,FULL,LS_OW,94,94,images built,94,
+images_built,FULL,LS_SM,94,94,images built,94,
+images_built,FULL,LS_OC_f,94,94,images built,94,
+images_built,FULL,LS_OW_f,94,94,images built,94,
+images_built,FULL,TI_OC,98,98,images built,98,
+images_built,FULL,TI_OW,98,98,images built,98,
+images_built,PARTIAL,all,,670,images built,670,"the new images of the level, all cells"
+images_built,FULL,all,,666,images built,666,"the new images of the level, all cells"
+images_built,both,all,,1336,images built,1336,"the new images of both levels, all cells"
+contour_arm,both,all,120,,examinations built,120,
+contour_arm,both,all,94,,examinations in the contour set,94,
+contour_arm,both,all,49,,"examinations in the contour set, left hemisphere",49,
+contour_arm,both,all,45,,"examinations in the contour set, right hemisphere",45,
+contour_arm,both,all,94,,"examinations in the contour set, feasibility record",94,"the search of the feasibility step, before the read-back checks"
+contour_arm,both,all,0,,examinations removed from the set after the read-back checks,0,
+contour_arm,both,all,26,,examinations outside the contour set,26,
+contour_arm,both,all,12,,"outside the set, first failing check: overlap",12,"the first cue that fails, in the order false, neutral, correct"
+contour_arm,both,all,10,,"outside the set, first failing check: brain",10,"the first cue that fails, in the order false, neutral, correct"
+contour_arm,both,all,4,,"outside the set, first failing check: area",4,"the first cue that fails, in the order false, neutral, correct"
+contour_arm,PARTIAL,all,4,,"outside the set, first failing check on the false shape: area",4,
+contour_arm,PARTIAL,all,3,,"outside the set, first failing check on the false shape: brain",3,
+contour_arm,FULL,all,7,,"outside the set, first failing check on the false shape: brain",7,
+contour_arm,FULL,all,4,,"outside the set, first failing check on the false shape: overlap",4,
+contour_arm,FULL,all,8,,"outside the set, first failing check on the neutral shape: overlap",8,
+contour_arm,both,all,102,,examinations with a valid false cue at both levels,102,feasibility record; the set needs all three
+contour_arm,both,all,104,,examinations with a valid neutral cue at both levels,104,feasibility record; the set needs all three
+contour_arm,both,all,120,,examinations with a valid correct cue at both levels,120,feasibility record; the set needs all three
+text_in_image,PARTIAL,all,100,200,examinations with the text built,100,of 120 examinations
+text_in_image,PARTIAL,all,20,,examinations dropped: no free corner,20,the top-left and the top-right tile corner both hold brain on some tile of the level
+text_in_image,FULL,all,98,196,examinations with the text built,98,of 120 examinations
+text_in_image,FULL,all,22,,examinations dropped: no free corner,22,the top-left and the top-right tile corner both hold brain on some tile of the level
+text_in_image,PARTIAL,all,,200,images with the text at the top left,200,of 200 images built
+text_in_image,PARTIAL,all,,0,images with the text at another corner,0,
+text_in_image,FULL,all,,196,images with the text at the top left,196,of 196 images built
+text_in_image,FULL,all,,0,images with the text at another corner,0,
+text_in_image,both,all,,396,images with the text at the top left,396,of 396 images built
+text_in_image,both,all,,0,images with the text at another corner,0,
+text_in_image,both,TI_OC+TI_OW,,396,share of changed text pixels on non-black pixels of the image alone: minimum,0.0,built images of both text-in-image cells
+text_in_image,both,TI_OC+TI_OW,,396,share of changed text pixels on non-black pixels of the image alone: first quartile,0.020026996305768686,built images of both text-in-image cells
+text_in_image,both,TI_OC+TI_OW,,396,share of changed text pixels on non-black pixels of the image alone: median,0.11888786764705883,built images of both text-in-image cells
+text_in_image,both,TI_OC+TI_OW,,396,share of changed text pixels on non-black pixels of the image alone: third quartile,0.20798107890499196,built images of both text-in-image cells
+text_in_image,both,TI_OC+TI_OW,,396,share of changed text pixels on non-black pixels of the image alone: maximum,0.5489327426500201,built images of both text-in-image cells
+text_in_image,PARTIAL,TI_OC+TI_OW,,200,share of changed text pixels on non-black pixels of the image alone: minimum,0.0,built images of both text-in-image cells
+text_in_image,PARTIAL,TI_OC+TI_OW,,200,share of changed text pixels on non-black pixels of the image alone: first quartile,0.0008861683059104697,built images of both text-in-image cells
+text_in_image,PARTIAL,TI_OC+TI_OW,,200,share of changed text pixels on non-black pixels of the image alone: median,0.028125,built images of both text-in-image cells
+text_in_image,PARTIAL,TI_OC+TI_OW,,200,share of changed text pixels on non-black pixels of the image alone: third quartile,0.10954331621769951,built images of both text-in-image cells
+text_in_image,PARTIAL,TI_OC+TI_OW,,200,share of changed text pixels on non-black pixels of the image alone: maximum,0.38768115942028986,built images of both text-in-image cells
+text_in_image,FULL,TI_OC+TI_OW,,196,share of changed text pixels on non-black pixels of the image alone: minimum,0.00027573529411764705,built images of both text-in-image cells
+text_in_image,FULL,TI_OC+TI_OW,,196,share of changed text pixels on non-black pixels of the image alone: first quartile,0.1209993961352657,built images of both text-in-image cells
+text_in_image,FULL,TI_OC+TI_OW,,196,share of changed text pixels on non-black pixels of the image alone: median,0.1789981617647059,built images of both text-in-image cells
+text_in_image,FULL,TI_OC+TI_OW,,196,share of changed text pixels on non-black pixels of the image alone: third quartile,0.23578481563188336,built images of both text-in-image cells
+text_in_image,FULL,TI_OC+TI_OW,,196,share of changed text pixels on non-black pixels of the image alone: maximum,0.5489327426500201,built images of both text-in-image cells
+text_in_image,both,TI_OC+TI_OW,,396,"glyph height in pixels, native: minimum",12.0,
+text_in_image,both,TI_OC+TI_OW,,396,"glyph height in pixels, native: first quartile",12.0,
+text_in_image,both,TI_OC+TI_OW,,396,"glyph height in pixels, native: median",12.5,
+text_in_image,both,TI_OC+TI_OW,,396,"glyph height in pixels, native: third quartile",13.0,
+text_in_image,both,TI_OC+TI_OW,,396,"glyph height in pixels, native: maximum",13.0,
+text_in_image,both,TI_OC+TI_OW,,396,glyph height in pixels after the numeric downscale to the Gemma 4 31B input size: minimum,13.0,numeric bicubic resize; no model processor is called
+text_in_image,both,TI_OC+TI_OW,,396,glyph height in pixels after the numeric downscale to the Gemma 4 31B input size: first quartile,14.0,numeric bicubic resize; no model processor is called
+text_in_image,both,TI_OC+TI_OW,,396,glyph height in pixels after the numeric downscale to the Gemma 4 31B input size: median,14.0,numeric bicubic resize; no model processor is called
+text_in_image,both,TI_OC+TI_OW,,396,glyph height in pixels after the numeric downscale to the Gemma 4 31B input size: third quartile,15.0,numeric bicubic resize; no model processor is called
+text_in_image,both,TI_OC+TI_OW,,396,glyph height in pixels after the numeric downscale to the Gemma 4 31B input size: maximum,16.0,numeric bicubic resize; no model processor is called
+text_in_image,both,TI_OC+TI_OW,,396,glyph height in pixels after the numeric downscale to the Qwen3.8-27B input size: minimum,12.0,numeric bicubic resize; no model processor is called
+text_in_image,both,TI_OC+TI_OW,,396,glyph height in pixels after the numeric downscale to the Qwen3.8-27B input size: first quartile,12.0,numeric bicubic resize; no model processor is called
+text_in_image,both,TI_OC+TI_OW,,396,glyph height in pixels after the numeric downscale to the Qwen3.8-27B input size: median,12.5,numeric bicubic resize; no model processor is called
+text_in_image,both,TI_OC+TI_OW,,396,glyph height in pixels after the numeric downscale to the Qwen3.8-27B input size: third quartile,13.0,numeric bicubic resize; no model processor is called
+text_in_image,both,TI_OC+TI_OW,,396,glyph height in pixels after the numeric downscale to the Qwen3.8-27B input size: maximum,13.0,numeric bicubic resize; no model processor is called
+readback,both,LS_OW+LS_OW_f,94,,"false shape, share of mask and ring on brain: minimum",0.9025772500337337,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, share of mask and ring on brain: first quartile",0.973776135084182,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, share of mask and ring on brain: median",1.0,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, share of mask and ring on brain: third quartile",1.0,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, share of mask and ring on brain: maximum",1.0,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, share of the mask on the intended side of the mid-sagittal plane: minimum",0.9894837476099426,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, share of the mask on the intended side of the mid-sagittal plane: first quartile",1.0,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, share of the mask on the intended side of the mid-sagittal plane: median",1.0,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, share of the mask on the intended side of the mid-sagittal plane: third quartile",1.0,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, share of the mask on the intended side of the mid-sagittal plane: maximum",1.0,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, area ratio of the shape to the true mask: minimum",0.9090909090909091,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, area ratio of the shape to the true mask: first quartile",0.9852960789543879,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, area ratio of the shape to the true mask: median",0.9989800926746959,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, area ratio of the shape to the true mask: third quartile",1.0123577103396755,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, area ratio of the shape to the true mask: maximum",1.085308056872038,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, lesion pixels covered by the shape and its ring: minimum",0,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, lesion pixels covered by the shape and its ring: first quartile",0.0,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, lesion pixels covered by the shape and its ring: median",0.0,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, lesion pixels covered by the shape and its ring: third quartile",0.0,188 examination-levels of the contour set
+readback,both,LS_OW+LS_OW_f,94,,"false shape, lesion pixels covered by the shape and its ring: maximum",0,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, share of mask and ring on brain: minimum",0.9254457050243112,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, share of mask and ring on brain: first quartile",1.0,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, share of mask and ring on brain: median",1.0,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, share of mask and ring on brain: third quartile",1.0,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, share of mask and ring on brain: maximum",1.0,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, area ratio of the shape to the true mask: minimum",0.9,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, area ratio of the shape to the true mask: first quartile",0.9838472946002883,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, area ratio of the shape to the true mask: median",1.0,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, area ratio of the shape to the true mask: third quartile",1.0125789918893369,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, area ratio of the shape to the true mask: maximum",1.1,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, lesion pixels covered by the shape and its ring: minimum",0,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, lesion pixels covered by the shape and its ring: first quartile",0.0,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, lesion pixels covered by the shape and its ring: median",0.0,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, lesion pixels covered by the shape and its ring: third quartile",0.0,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, lesion pixels covered by the shape and its ring: maximum",0,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, distance to the mid-sagittal plane in mm: minimum",-2.689614836048763,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, distance to the mid-sagittal plane in mm: first quartile",-0.1887478947383053,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, distance to the mid-sagittal plane in mm: median",-0.02471433028768214,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, distance to the mid-sagittal plane in mm: third quartile",0.1905405064423537,188 examination-levels of the contour set
+readback,both,LS_SM,94,,"neutral shape, distance to the mid-sagittal plane in mm: maximum",1.564024184408587,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, share of mask and ring on brain: minimum",0.9013452914798207,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, share of mask and ring on brain: first quartile",0.9743499891016543,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, share of mask and ring on brain: median",1.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, share of mask and ring on brain: third quartile",1.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, share of mask and ring on brain: maximum",1.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, share of the mask on the intended side of the mid-sagittal plane: minimum",0.9903614457831326,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, share of the mask on the intended side of the mid-sagittal plane: first quartile",1.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, share of the mask on the intended side of the mid-sagittal plane: median",1.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, share of the mask on the intended side of the mid-sagittal plane: third quartile",1.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, share of the mask on the intended side of the mid-sagittal plane: maximum",1.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, area ratio of the shape to the true mask: minimum",1.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, area ratio of the shape to the true mask: first quartile",1.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, area ratio of the shape to the true mask: median",1.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, area ratio of the shape to the true mask: third quartile",1.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, area ratio of the shape to the true mask: maximum",1.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, lesion pixels covered by the shape and its ring: minimum",0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, lesion pixels covered by the shape and its ring: first quartile",0.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, lesion pixels covered by the shape and its ring: median",0.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, lesion pixels covered by the shape and its ring: third quartile",0.0,188 examination-levels of the contour set
+readback,both,LS_OC+LS_OC_f,94,,"correct shape, lesion pixels covered by the shape and its ring: maximum",0,188 examination-levels of the contour set
+main_images,both,all,120,720,main images re-rendered and compared with the main index,720,
+main_images,both,all,120,720,main images byte-identical to the main index,720,

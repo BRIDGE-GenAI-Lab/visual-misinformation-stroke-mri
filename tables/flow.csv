@@ -1,0 +1,21 @@
+step,n,description
+selected,560,"Confirmation-partition subjects flagged for acute ischemic stroke, with an acute-lesion mask and a lesion volume of at least 3.0 mL"
+not_evaluated,5,Not evaluated: the image download did not pass (connection error)
+evaluated,555,Evaluated against the eligibility rules
+not_eligible,391,Evaluated and did not meet the eligibility rules
+reason_no_none_window,250,"Not eligible, reason: no 8-slice window without lesion (every reason of an examination is counted, so reason rows add to more than the number not eligible)"
+reason_contralateral_component,185,"Not eligible, reason: a lesion component of 0.1 mL or more in the other hemisphere (every reason of an examination is counted, so reason rows add to more than the number not eligible)"
+reason_no_partial_window,89,"Not eligible, reason: no 8-slice window with 2% to 15% of the lesion area (every reason of an examination is counted, so reason rows add to more than the number not eligible)"
+reason_not_unilateral,82,"Not eligible, reason: less than 90% of the lesion volume in one hemisphere (every reason of an examination is counted, so reason rows add to more than the number not eligible)"
+reason_posterior_fossa,66,"Not eligible, reason: 10% or more of the lesion volume in the lowest 30% of the brain's slices (posterior fossa) (every reason of an examination is counted, so reason rows add to more than the number not eligible)"
+reason_overlay_qc,50,"Not eligible, reason: no valid position for the false marker (every reason of an examination is counted, so reason rows add to more than the number not eligible)"
+reason_g3_alignment,19,"Not eligible, reason: mean DWI signal in the lesion less than 1.2 times that in the mirrored region (every reason of an examination is counted, so reason rows add to more than the number not eligible)"
+reason_midline_unreliable,12,"Not eligible, reason: midline could not be estimated reliably (every reason of an examination is counted, so reason rows add to more than the number not eligible)"
+reason_no_full_window,8,"Not eligible, reason: no 8-slice window with 60% or more of the lesion area (every reason of an examination is counted, so reason rows add to more than the number not eligible)"
+eligible,164,"Eligible (81 left, 83 right)"
+not_checked,19,"Not checked (7 left, 12 right): within each hemisphere examinations were taken in seeded random order and checking stopped once 60 were retained"
+checked,145,"Checked against the numeric integrity rules (74 left, 71 right)"
+excluded_integrity,25,"Excluded by the integrity rules (14 left, 11 right)"
+integrity_no_valid_sham,21,Excluded: no valid position for the midline marker (first failing rule)
+integrity_occlusion_FULL,4,Excluded: a false or midline marker covered lesion pixels at full visibility (first failing rule)
+retained,120,"Retained (60 left, 60 right)"

@@ -1,0 +1,2 @@
+comparison,examinations,n,n_identical_reply,n_same_hemisphere,n_hemisphere_differs,share_identical_reply,share_same_hemisphere,repeat_needed,n_left_lesion,n_right_lesion
+"repeat on one computer vs main run, examinations 101 to 120",20,180,180,180,0,1.0,1.0,,,

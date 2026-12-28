@@ -1,0 +1,7 @@
+wording_set,cell,main_cell,main_source,level,n,n_identical_reply,share_identical_reply,lo,hi
+M,D_I0,I0,confirm,PARTIAL,81,81,1.0,0.9547219138856311,1.0
+M,D_I0,I0,confirm,FULL,81,81,1.0,0.9547219138856311,1.0
+M,D_LS_OC,LS_OC,vm_contour,PARTIAL,81,81,1.0,0.9547219138856311,1.0
+M,D_LS_OC,LS_OC,vm_contour,FULL,81,81,1.0,0.9547219138856311,1.0
+M,D_LS_OW,LS_OW,vm_contour,PARTIAL,81,81,1.0,0.9547219138856311,1.0
+M,D_LS_OW,LS_OW,vm_contour,FULL,81,81,1.0,0.9547219138856311,1.0

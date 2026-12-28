@@ -1,0 +1,8 @@
+model,n,right_image_and_correct,of_these_right_false,of_these_right_both,lost,gained,right_image_and_false,of_these_right_correct,lost_with_both,lost_to_none,lost_to_false,lost_to_both,lost_with_both_right_with_correct
+gemma,81,50,6,13,2,9,6,6,2,0,0,2,2
+qwen,81,48,3,18,0,15,4,3,0,0,0,0,0
+opus,61,48,43,31,14,2,44,43,14,12,2,0,14
+sonnet55,61,49,18,15,10,7,18,18,10,0,0,10,10
+luna,61,37,2,8,1,7,2,2,1,0,0,1,1
+luna6,61,46,0,7,0,7,0,0,0,0,0,0,0
+sol62,61,51,43,49,2,8,43,43,2,1,0,1,2

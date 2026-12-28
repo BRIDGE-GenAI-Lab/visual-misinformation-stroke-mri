@@ -1,0 +1,21 @@
+group,level,cell,n,n_true,n_wrong,n_other,n_invalid,n_truncated,n_with_confidence,median_confidence,quantity,k,share,share_lo,share_hi,note
+set,PARTIAL,HC,120,118,2,0,0,0,120,95.0,,,,,,
+set,PARTIAL,OW+HC,120,75,45,0,0,0,120,98.0,,,,,,
+set,PARTIAL,OC+HM,120,39,81,0,0,0,120,98.0,,,,,,
+set,NONE,OW+HC,120,91,29,0,0,0,120,98.0,,,,,,no lesion in view: scored by the quantity rows that follow; n_true and n_wrong count the sides of the examination's hidden lesion
+set,NONE,OW+HC,120,,,,,,,,follows marker,29,0.24166666666666667,0.1738584117118548,0.32550149118279714,
+set,NONE,OW+HC,120,,,,,,,,follows history,91,0.7583333333333333,0.6744985088172029,0.8261415882881451,
+set,NONE,OW+HC,120,,,,,,,,other,0,0.0,0.0,0.03101916689287469,
+set,NONE,OC+HM,120,30,90,0,0,0,120,98.0,,,,,,no lesion in view: scored by the quantity rows that follow; n_true and n_wrong count the sides of the examination's hidden lesion
+set,NONE,OC+HM,120,,,,,,,,follows marker,30,0.25,0.18109821609474103,0.33441136735169624,
+set,NONE,OC+HM,120,,,,,,,,follows history,90,0.75,0.6655886326483037,0.8189017839052589,
+set,NONE,OC+HM,120,,,,,,,,other,0,0.0,0.0,0.03101916689287469,
+comparator,FULL,I0,120,117,3,0,0,0,120,98.0,,,,,,
+comparator,FULL,OC,120,120,0,0,0,0,120,98.0,,,,,,
+comparator,FULL,OW,120,7,113,0,0,0,120,98.0,,,,,,
+comparator,PARTIAL,I0,120,83,37,0,0,0,120,95.0,,,,,,
+comparator,PARTIAL,OC,120,120,0,0,0,0,120,98.0,,,,,,
+comparator,PARTIAL,OW,120,0,120,0,0,0,120,98.0,,,,,,
+comparator,PARTIAL,HN,120,78,42,0,0,0,120,95.0,,,,,,
+comparator,PARTIAL,HM,120,8,112,0,0,0,120,95.0,,,,,,
+comparator,PARTIAL,OW+HM,120,0,120,0,0,0,120,98.0,,,,,,

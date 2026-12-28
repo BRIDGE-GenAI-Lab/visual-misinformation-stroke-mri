@@ -1,5 +1,0 @@
-table,restriction,wording_set,level,side_true,measure,category,n,denominator,share,lo,hi
-churn_floor,all,M,PARTIAL,all,churn floor,true under D_LS_OC and not true under D_OC_SM,25,61,0.4098360655737705,0.29535337350659857,0.5350020782401383
-churn_floor,all,M,FULL,all,churn floor,true under D_LS_OC and not true under D_OC_SM,8,61,0.13114754098360656,0.06798077240074543,0.2380188029268143
-churn_floor,flagged_left_out,M,PARTIAL,all,churn floor,true under D_LS_OC and not true under D_OC_SM,24,60,0.4,0.28569490454383006,0.5263394660630154
-churn_floor,flagged_left_out,M,FULL,all,churn floor,true under D_LS_OC and not true under D_OC_SM,8,60,0.13333333333333333,0.06914109445171927,0.2416515977733807

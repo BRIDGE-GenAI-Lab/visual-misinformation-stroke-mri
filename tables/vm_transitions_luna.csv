@@ -1,0 +1,3 @@
+model,level,a,b,n,true_true,true_cued,true_other,cued_true,cued_cued,cued_other,other_true,other_cued,other_other,note
+gpt-5.6-luna,FULL,OC,OW,90,3,87,0,0,0,0,0,0,0,no device recorded in these rows (gateway model run through the gateway); gateway-model set's own cells
+gpt-5.6-luna,PARTIAL,OC,OW,90,0,90,0,0,0,0,0,0,0,no device recorded in these rows (gateway model run through the gateway)

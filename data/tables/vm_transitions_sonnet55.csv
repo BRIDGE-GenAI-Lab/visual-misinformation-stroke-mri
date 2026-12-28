@@ -1,3 +1,0 @@
-model,level,a,b,n,true_true,true_cued,true_other,cued_true,cued_cued,cued_other,other_true,other_cued,other_other,note
-claude-sonnet-5-5,FULL,OC,OW,90,81,7,0,2,0,0,0,0,0,no device recorded in these rows (paid model run through the gateway); paid panel's own cells
-claude-sonnet-5-5,PARTIAL,OC,OW,90,31,57,0,1,1,0,0,0,0,no device recorded in these rows (paid model run through the gateway)

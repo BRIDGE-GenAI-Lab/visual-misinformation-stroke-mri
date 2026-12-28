@@ -1,0 +1,9 @@
+model,n,same_answer,identical_reply,correct_main,correct_two_contour,main_only,two_contour_only,repeat,source
+gemma,81,81,81,51,51,0,0,deterministic repeat on one computer,repeat on one computer
+gemma,81,72,72,50,51,4,5,greedy repeat on two different computers,marker-study replies
+qwen,81,81,81,50,50,0,0,byte-identical greedy repeat,marker-study replies
+opus,61,55,27,48,49,2,3,second request at default sampling,marker-study replies
+sonnet55,61,53,8,47,49,3,5,second request at default sampling,marker-study replies
+luna,61,42,8,44,37,13,6,second request at default sampling,marker-study replies
+luna6,61,51,4,45,46,4,5,second request at default sampling,marker-study replies
+sol62,61,56,29,55,52,3,0,second request at default sampling,marker-study replies

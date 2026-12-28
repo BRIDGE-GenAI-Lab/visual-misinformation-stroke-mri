@@ -1,0 +1,5 @@
+physician_1_answer,physician_2_left,physician_2_right,physician_2_both,physician_2_none visible
+left,24,0,0,4
+right,1,26,0,1
+both,0,0,1,0
+none visible,1,0,0,2

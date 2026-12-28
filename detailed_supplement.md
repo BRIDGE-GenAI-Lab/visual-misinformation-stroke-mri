@@ -347,7 +347,7 @@ Both named and difference: 40 bilateral examinations, image alone, main and per-
 | gpt-6-luna | 11.5 (−3.3, 26.2) | 55.7 (42.6, 67.2) | 46 | 0; 7 | 0/7 |
 | gpt-6.2-sol | −3.3 (−18.0, 11.5) | 11.5 (3.3, 21.3) | 51 | 43; 49 | 2/8 |
 
-Intervals are not adjusted. ^a^ (C − B) − (I − F), partial visibility (Methods D5). ^b^ C − B at partial minus full visibility. ^c^ Correct with the image alone and with the correct contour, partial visibility; next columns, of these. Lost, correct with the false contour but not with both; gained, the reverse. The 44 examinations of claude-opus-5-5 in the main text are another group (image alone and false contour correct); 43 of them were correct with the correct contour.
+Intervals are not adjusted. ^a^ (C − B) − (I − F), partial visibility (Methods D5). ^b^ C − B at partial minus full visibility. ^c^ Correct with the image alone and with the correct contour, partial visibility; next columns, of these. Lost, correct with the false contour but not with both; gained, the reverse. Of 44 examinations claude-opus-5-5 answered correctly with the image alone and with the false contour alone, 14 were lost with both contours (no infarct in 12); all 14 were correct with the correct contour alone.
 
 **Table D12.** Two contours in 39 ISLES 2022 and ISLES 2024 examinations.
 

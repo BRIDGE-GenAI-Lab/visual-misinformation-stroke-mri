@@ -12,7 +12,7 @@ With "x - y", x is the rate under the first and y under the second condition, pa
 - `coverage_confirm_qwen_PARTIAL.csv`: Qwen3.8-27B, marker study at partial visibility: accuracy with the image alone (acc_I0) and with the correct marker (acc_OC), their difference and the discordant examinations, by thirds of the examinations according to the share of the displayed lesion that the correct marker covers (cov_min to cov_max)
 - `coverage_confirm_sol62_PARTIAL.csv`: gpt-6.2-sol, marker study at partial visibility: accuracy with the image alone (acc_I0) and with the correct marker (acc_OC), their difference and the discordant examinations, by thirds of the examinations according to the share of the displayed lesion that the correct marker covers (cov_min to cov_max)
 - `coverage_confirm_sonnet55_PARTIAL.csv`: claude-sonnet-5-5, marker study at partial visibility: accuracy with the image alone (acc_I0) and with the correct marker (acc_OC), their difference and the discordant examinations, by thirds of the examinations according to the share of the displayed lesion that the correct marker covers (cov_min to cov_max)
-- `coverage_interaction.csv`: eTable 11: loss from the false contour beside the correct contour against the loss from the false contour alone (contour) and against the loss at full visibility (coverage), with 95% bootstrap intervals.
+- `coverage_interaction.csv`: eTable 2: loss from the false contour beside the correct contour against the loss from the false contour alone (contour) and against the loss at full visibility (coverage), with 95% bootstrap intervals.
 - `cue_dependence.csv`: Figure 4: replies of the same examination to the correct and to the false version of a cue
 - `eresults4_where_answers_went.csv`: marker study, open-weight models: replies under each condition for the examinations read correctly from the image alone
 - `etable1_composition.csv`: conditions of the marker study: the images and text blocks of each condition
@@ -20,8 +20,8 @@ With "x - y", x is the rate under the first and y under the second condition, pa
 - `etable3_families.csv`: marker study: the two groups of four contrasts of each model, marker alone and marker with history, with 95% intervals, exact McNemar P values and Holm-adjusted P values
 - `etable4_secondary_contrasts.csv`: marker study: further contrasts of each model, unadjusted
 - `etable5_robustness.md`: marker on one slice, ring, and history with marker: summary of the contrasts
-- `external_classes.csv`: eTable 12: ISLES 2022 and ISLES 2024 examinations, replies to each two-contour display by class (source: both datasets, each dataset, and the examinations not used in development)
-- `external_contrasts.csv`: eTable 12: ISLES 2022 and ISLES 2024 examinations, two-contour contrasts, with Holm-adjusted P values of the four main contrasts in the two datasets together
+- `external_classes.csv`: eTable 3: ISLES 2022 and ISLES 2024 examinations, replies to each two-contour display by class (source: both datasets, each dataset, and the examinations not used in development)
+- `external_contrasts.csv`: eTable 3: ISLES 2022 and ISLES 2024 examinations, two-contour contrasts, with Holm-adjusted P values of the four main contrasts in the two datasets together
 - `flow.csv`: numbers of examinations at each selection step
 - `four_displays.csv`: two-contour set, partial visibility: examinations right with the image alone and with the false contour alone, and how many of these were lost with both contours.
 - `isles2024_gemma_comparisons.csv`: Gemma 4 31B, ISLES 2024: paired contrasts
@@ -41,8 +41,8 @@ With "x - y", x is the rate under the first and y under the second condition, pa
 - `marker_study_counts_sol62.csv`: gpt-6.2-sol, marker study: replies with the true and with the false hemisphere only, by display and condition
 - `marker_study_counts_sonnet55.csv`: claude-sonnet-5-5, marker study: replies with the true and with the false hemisphere only, by display and condition
 - `no_infarct_replies.csv`: replies to two contours that reported no infarct
-- `physician_reading.csv`: eMethods 17: answers of the two physician authors, one against the other (rows, physician 1; columns, physician 2).
-- `response_controls.csv`: Table 4 and eTable 10: response controls
+- `physician_reading.csv`: Methods D17: answers of two radiologists, one against the other (rows, radiologist 1; columns, radiologist 2).
+- `response_controls.csv`: Table 4 and Table D10: response controls
 - `retest.csv`: image alone asked twice: agreement of the two replies
 - `review_confidence_gemma.csv`: Gemma 4 31B: stated confidence by condition
 - `review_confidence_qwen.csv`: Qwen3.8-27B: stated confidence by condition
@@ -90,13 +90,13 @@ With "x - y", x is the rate under the first and y under the second condition, pa
 - `secondary_confirm_qwen.csv`: Qwen3.8-27B, marker study: the further contrasts as proportions
 - `secondary_confirm_sol62.csv`: gpt-6.2-sol, marker study: the further contrasts as proportions
 - `secondary_confirm_sonnet55.csv`: claude-sonnet-5-5, marker study: the further contrasts as proportions
-- `sensitivity.csv`: eMethods 11, 13 and 15: contour contrasts in all and in the strictly unilateral examinations, and without examinations with an image-audit flag
-- `side_inclusion.csv`: eResults 10: replies that included the true and the false hemisphere, by model, visibility and display.
-- `single_cue_contrasts.csv`: Table 2 and eTable 7: contrasts of the single false cues
-- `starting_point.csv`: eTable 11: two contours at partial visibility, examinations with the same starting point: correct with the image alone and with the correct contour, and correct with the image alone and with the false contour; how many were correct with the other displays, and the replies to both contours.
+- `sensitivity.csv`: Methods D11, D13 and D15: contour contrasts in all and in the strictly unilateral examinations, and without examinations with an image-audit flag
+- `side_inclusion.csv`: Results D10: replies that included the true and the false hemisphere, by model, visibility and display.
+- `single_cue_contrasts.csv`: Table 2 and Table D7: contrasts of the single false cues
+- `starting_point.csv`: eTable 2: two contours at partial visibility, examinations with the same starting point: correct with the image alone and with the correct contour, and correct with the image alone and with the false contour; how many were correct with the other displays, and the replies to both contours.
 - `transitions.csv`: two-contour set: replies of the same examination to two displays, by class, model and visibility.
-- `two_contour_classes.csv`: eTable 8: replies to each two-contour display by class
-- `two_contour_contrasts.csv`: eTable 9: two-contour contrasts, both visibility levels
+- `two_contour_classes.csv`: Table D8: replies to each two-contour display by class
+- `two_contour_contrasts.csv`: eTable 1: two-contour contrasts, both visibility levels
 - `vm_build_summary.csv`: What was built: images per cell and level, contour set membership and the first failing checks outside it, text in image built and dropped with the corner used and its legibility measures, the read-back ranges of the false, neutral and correct shapes, and the re-render check of the marker-study images.
 - `vm_contour_gemma.csv`: Gemma 4 31B, outline contour (LS_OC, LS_OW, LS_SM): accuracy contrasts x - y (hemisphere correct), paired within examination, with the Newcombe-Wilson 95% interval, the exact McNemar P, the paired counts and, where the contrast belongs to a family, the Holm-adjusted P within model; the table also holds the neutral-shift sensitivity rows for the contour cells, whose label names the restriction.
 - `vm_contour_gemma_channel.csv`: Gemma 4 31B, outline contour (LS_OC, LS_OW, LS_SM): one row per channel and cue (true, cued, neutral, none) and level, with counts, accuracy with its Wilson interval and the median stated confidence.

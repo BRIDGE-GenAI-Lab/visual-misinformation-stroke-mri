@@ -17,6 +17,7 @@ Not included: building the images of the bilateral and ISLES examinations, and t
 | Item | Contents |
 |---|---|
 | `README.md` | this file |
+| `detailed_supplement.md` | the supplement in full: sections and tables D1 and on, which `tables/README.md` names |
 | `extended_methods.md` | long form of the supplementary methods and results |
 | `LICENSE` | MIT license |
 | `requirements.txt` | versions of the Python packages |
